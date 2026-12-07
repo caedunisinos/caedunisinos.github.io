@@ -351,7 +351,7 @@ const posts = [
     titulo: "Retrospectiva CAED 2026: um ano de conquistas e transformações",
     link: "https://caedunisinos.com.br/noticias/retrospectiva-caed-2026.html",
     resumo: "Relembre os principais momentos de 2026 no CAED: eventos, conquistas, projetos e tudo que marcou o ano da Gestão A Mudança Precisa Continuar.",
-    data: "30/11/2026",
+    data: "07/12/2026",
     horario: "08:00",
     categoria: "institucional",
     categoriaLabel: "🎄 Retrospectiva CAED",
