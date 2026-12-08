@@ -284,7 +284,58 @@ footer{background:var(--brd-dk);border-top:1px solid rgba(201,168,76,.15);paddin
 .explore-highlight{text-align:center;margin-top:2.5rem;position:relative;z-index:2}
 .explore-highlight a{display:inline-flex;align-items:center;gap:.6rem;font-family:'Montserrat',sans-serif;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--gold);border:1px solid rgba(201,168,76,.3);padding:.85rem 1.8rem;border-radius:50px;transition:all .25s}
 .explore-highlight a:hover{background:var(--gold);color:var(--brd-dk);transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,168,76,.3)}
+/* ===== BARRA DE BUSCA EM EXPLORE O CAED ===== */
+.explore-search{
+  display:flex;align-items:center;gap:0;
+  max-width:640px;margin:2rem auto 0;
+  background:rgba(0,0,0,.35);
+  border:1px solid rgba(201,168,76,.3);
+  border-radius:50px;
+  padding:.35rem .35rem .35rem 1.4rem;
+  position:relative;z-index:2;
+  transition:border-color .3s,box-shadow .3s;
+}
+.explore-search:focus-within{
+  border-color:var(--gold);
+  box-shadow:0 0 0 4px rgba(201,168,76,.12),0 8px 24px rgba(0,0,0,.4);
+}
+.explore-search-icon{
+  color:rgba(201,168,76,.6);font-size:.95rem;margin-right:.7rem;
+  flex-shrink:0;transition:color .3s;
+}
+.explore-search:focus-within .explore-search-icon{color:var(--gold)}
+.explore-search-input{
+  flex:1;background:transparent;border:none;outline:none;
+  color:var(--cream);font-family:'EB Garamond',serif;font-size:1.05rem;
+  padding:.75rem 0;min-width:0;
+}
+.explore-search-input::placeholder{color:rgba(224,208,176,.45);font-style:italic}
+.explore-search-input::-webkit-search-cancel-button{-webkit-appearance:none}
+.explore-search-btn{
+  display:flex;align-items:center;gap:.4rem;
+  background:var(--gold);color:var(--brd-dk);
+  border:none;border-radius:50px;
+  padding:.7rem 1.5rem;
+  font-family:'Montserrat',sans-serif;font-size:.7rem;font-weight:700;
+  letter-spacing:.1em;text-transform:uppercase;
+  cursor:pointer;transition:background .2s,transform .2s;flex-shrink:0;
+}
+.explore-search-btn:hover{background:var(--gold-lt);transform:scale(1.02)}
+.explore-search-btn i{font-size:.75rem}
 
+/* Visually hidden (acessibilidade) */
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+
+@media(max-width:600px){
+  .explore-search{padding:.3rem .3rem .3rem 1rem}
+  .explore-search-input{font-size:.95rem}
+  .explore-search-btn{padding:.6rem 1rem}
+  .explore-search-btn span{display:none}
+  .explore-search-btn i{font-size:.9rem}
+}
 /* ACESSIBILIDADE */
 .skip-link:focus{top:10px !important;background:#0b251e;color:#c5a880;outline:2px solid #c5a880}
 body.alto-contraste{background:#000 !important;color:#fff !important}
@@ -427,7 +478,25 @@ body.animacoes-reduzidas *{animation-duration:0.01ms !important;transition-durat
       <h2 class="sec-title" id="explore-h">Explore o <em>CAED</em></h2>
       <p class="sec-lead">Encontre rapidamente o que você procura. Navegue por nossas seções e descubra todos os recursos que preparamos para você.</p>
     </div>
-
+ <!-- ⬇⬇ NOVO: Barra de busca ⬇⬇ -->
+  <form class="explore-search" role="search" action="/pesquisa.html" method="get">
+    <label for="explore-search-input" class="sr-only">Buscar no site do CAED</label>
+    <i class="fas fa-search explore-search-icon" aria-hidden="true"></i>
+    <input
+      type="search"
+      id="explore-search-input"
+      name="q"
+      class="explore-search-input"
+      placeholder="Buscar notícias, guias, produtos, gestão…"
+      autocomplete="off"
+      required
+    />
+    <button type="submit" class="explore-search-btn">
+      <span>Buscar</span>
+      <i class="fas fa-arrow-right" aria-hidden="true"></i>
+    </button>
+  </form>
+  <!-- ⬆⬆ FIM ⬆⬆ -->
     <div class="explore-tabs" role="tablist" aria-label="Categorias de navegação">
       <button class="explore-tab active" role="tab" aria-selected="true" aria-controls="panel-jornada" data-target="jornada">🎓 Jornada Acadêmica</button>
       <button class="explore-tab" role="tab" aria-selected="false" aria-controls="panel-caed" data-target="caed">🏛️ Descubra o CAED</button>
@@ -441,6 +510,20 @@ body.animacoes-reduzidas *{animation-duration:0.01ms !important;transition-durat
         <a href="/guia-do-estudante.html" class="explore-card"><span class="explore-icon" aria-hidden="true">🗺️</span><span class="explore-title">Guia do Estudante</span><span class="explore-desc">Tudo sobre a vida acadêmica na UNISINOS: calendário, dicas e recursos.</span><span class="explore-cta">Acessar →</span></a>
         <a href="https://fabiowlademir.github.io/simuladosdireito/" target="_blank" rel="noopener" class="explore-card"><span class="explore-icon" aria-hidden="true">📚</span><span class="explore-title">Simulados para Estudo</span><span class="explore-desc">Pratique para suas provas com nossos simulados gratuitos.</span><span class="explore-cta">Acessar →</span></a>
         <a href="/vagas-estagio-direito.html" class="explore-card"><span class="explore-icon" aria-hidden="true">💼</span><span class="explore-title">Vagas de Estágio</span><span class="explore-desc">Oportunidades na área jurídica em Porto Alegre, São Leopoldo e região.</span><span class="explore-cta">Acessar →</span></a>
+        <div class="explore-panel active" id="panel-jornada" role="tabpanel">
+  <div class="explore-grid">
+    <a href="/noticias/dicas-calouros-direito-caed-unisinos.html" class="explore-card">
+      <span class="explore-icon" aria-hidden="true">🎓</span>
+      <span class="explore-title">Guia do Calouro 2026/1</span>
+      <span class="explore-desc">Dicas essenciais para começar o semestre com o pé direito: salas, app, cantos de estudo e networking.</span>
+      <span class="explore-cta">Ler o guia →</span>
+    </a>
+    <a href="/noticias.html" class="explore-card">…</a>
+    <a href="/guia-do-estudante.html" class="explore-card">…</a>
+    <a href="https://fabiowlademir.github.io/simuladosdireito/" class="explore-card">…</a>
+    <a href="/vagas-estagio-direito.html" class="explore-card">…</a>
+  </div>
+</div>
       </div>
     </div>
 
@@ -944,5 +1027,25 @@ document.addEventListener('DOMContentLoaded', function() {
 
 <!-- ===== CONTADOR GLOBAL DE VISITAS ===== -->
 <script src="/js/contador-loader.js"></script>
+  <script>
+(function(){
+  const params = new URLSearchParams(location.search);
+  const q = params.get('q');
+  if (!q) return;
+  // Google CSE clássico usa #gsc-i-id1; alguns layouts usam input.gsc-input
+  const input = document.querySelector('#gsc-i-id1')
+             || document.querySelector('input.gsc-input')
+             || document.querySelector('input[name="q"]');
+  if (input) {
+    input.value = q;
+    const form = input.closest('form');
+    if (form) {
+      // Dispara a busca automaticamente
+      form.querySelector('button[type="submit"], input[type="submit"]')?.click()
+        || form.submit();
+    }
+  }
+})();
+</script>
 </body>
 </html>
