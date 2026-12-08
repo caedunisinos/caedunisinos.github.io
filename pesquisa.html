@@ -135,17 +135,120 @@
     .search-form button:hover{background:var(--gold-lt)}
     .search-hint{font-family:'Montserrat',sans-serif;font-size:.7rem;letter-spacing:.05em;color:rgba(201,168,76,.6);display:flex;align-items:center;gap:.5rem}
 
-    /* GOOGLE CSE - TEMA CAED */
-    .gsc-control-cse{background:transparent !important;border:none !important;padding:0 !important;font-family:'EB Garamond',serif !important}
-    .gsc-webResult.gsc-result{background:rgba(34,18,24,.4) !important;border:1px solid rgba(201,168,76,.15) !important;border-radius:6px !important;padding:1rem !important;margin-bottom:1rem !important}
-    .gsc-webResult.gsc-result:hover{border-color:rgba(201,168,76,.4) !important}
-    .gs-title{color:var(--gold) !important;font-family:'Playfair Display',serif !important;font-size:1.2rem !important}
-    .gs-title:hover{color:var(--gold-lt) !important}
-    .gs-snippet{color:var(--cream-dk) !important;font-size:1rem !important;line-height:1.5 !important}
-    .gs-visibleUrl{color:rgba(201,168,76,.6) !important;font-family:'Montserrat',sans-serif !important;font-size:0.75rem !important}
-    .gsc-cursor-page{color:var(--gold) !important;background:rgba(201,168,76,.1) !important;border:1px solid rgba(201,168,76,.2) !important;border-radius:4px !important;padding:0.4rem 0.8rem !important;margin:0 0.2rem !important}
-    .gsc-cursor-current-page{background:var(--gold) !important;color:var(--brd-dk) !important;font-weight:bold !important}
-    .gsc-cursor-box{text-align:center !important;margin-top:2rem !important}
+    /* ===== GOOGLE CSE – TEMA ESCURO CAED ===== */
+    /* Força o contêiner principal a ter fundo transparente */
+    .gsc-control-cse,
+    .gsc-control-cse .gsc-control-wrapper-cse,
+    .gsc-control-cse .gsc-results-wrapper-overlay {
+      background: transparent !important;
+      border: none !important;
+      color: var(--cream) !important;
+    }
+
+    /* Caixa de resultados individuais */
+    .gsc-webResult.gsc-result,
+    .gsc-results .gsc-webResult.gsc-result {
+      background: rgba(34, 18, 24, 0.6) !important;
+      border: 1px solid rgba(201, 168, 76, 0.2) !important;
+      border-radius: 6px !important;
+      padding: 1rem !important;
+      margin-bottom: 1rem !important;
+    }
+    .gsc-webResult.gsc-result:hover {
+      border-color: rgba(201, 168, 76, 0.5) !important;
+    }
+
+    /* Títulos dos resultados */
+    .gs-title,
+    .gs-title b {
+      color: var(--gold) !important;
+      font-family: 'Playfair Display', serif !important;
+      font-size: 1.2rem !important;
+      text-decoration: none !important;
+    }
+    .gs-title:hover {
+      color: var(--gold-lt) !important;
+      text-decoration: underline !important;
+    }
+
+    /* Trechos (snippets) */
+    .gs-snippet {
+      color: var(--cream-dk) !important;
+      font-size: 1rem !important;
+      line-height: 1.6 !important;
+    }
+
+    /* URL visível */
+    .gs-visibleUrl,
+    .gs-visibleUrl-long {
+      color: rgba(201, 168, 76, 0.7) !important;
+      font-family: 'Montserrat', sans-serif !important;
+      font-size: 0.75rem !important;
+    }
+
+    /* Paginação */
+    .gsc-cursor-page {
+      color: var(--gold) !important;
+      background: rgba(201, 168, 76, 0.1) !important;
+      border: 1px solid rgba(201, 168, 76, 0.2) !important;
+      border-radius: 4px !important;
+      padding: 0.4rem 0.8rem !important;
+      margin: 0 0.2rem !important;
+    }
+    .gsc-cursor-current-page {
+      background: var(--gold) !important;
+      color: var(--brd-dk) !important;
+      font-weight: bold !important;
+    }
+
+    /* Caixa de input (caso apareça) */
+    .gsc-input-box,
+    td.gsc-input {
+      background: rgba(0, 0, 0, 0.3) !important;
+      border: 1px solid rgba(201, 168, 76, 0.3) !important;
+    }
+    input.gsc-input {
+      color: var(--cream) !important;
+      background: transparent !important;
+    }
+    input.gsc-input::placeholder {
+      color: rgba(245, 237, 216, 0.5) !important;
+    }
+
+    /* Botão de busca (caso apareça) */
+    input.gsc-search-button,
+    input.gsc-search-button-v2 {
+      background-color: var(--gold) !important;
+      border-color: var(--gold) !important;
+      color: var(--brd-dk) !important;
+      border-radius: 3px !important;
+    }
+
+    /* Textos auxiliares */
+    .gsc-result-info,
+    .gsc-orderby-label,
+    .gsc-selected-option,
+    .gsc-option-menu-item {
+      color: var(--cream-dk) !important;
+      font-size: 0.85rem !important;
+    }
+
+    /* Abas de refinamento (se houver) */
+    .gsc-tabHeader.gsc-tabhActive,
+    .gsc-refinementHeader.gsc-refinementhActive {
+      border-bottom: 2px solid var(--gold) !important;
+      color: var(--gold) !important;
+      background: transparent !important;
+    }
+    .gsc-tabHeader.gsc-tabhInactive,
+    .gsc-refinementHeader {
+      color: rgba(224, 208, 176, 0.6) !important;
+    }
+
+    /* Corrige links dentro do CSE para não ficarem azuis */
+    .gsc-control-cse a {
+      color: var(--gold) !important;
+    }
 
     /* QUICK LINKS */
     .quick-links{margin:3rem 0 2rem;text-align:center}
@@ -300,7 +403,6 @@
 
       <!-- RESULTADOS CSE -->
       <div class="gcse-searchresults-only" data-queryParameterName="q"></div>
-      <script async src="https://cse.google.com/cse.js?cx=971e66c5bd61e4cab"></script>
 
       <!-- QUICK LINKS -->
       <div class="quick-links">
@@ -437,6 +539,9 @@
     <button onclick="acceptCookies()" style="background:#c5a880; color:#0b251e; border:none; padding:8px 28px; border-radius:6px; font-weight:700; font-size:0.85rem; cursor:pointer;">Aceitar</button>
   </div>
 </div>
+
+<!-- ===== GOOGLE CSE SCRIPT (ÚLTIMO, PARA CARREGAR APÓS O CSS) ===== -->
+<script async src="https://cse.google.com/cse.js?cx=971e66c5bd61e4cab"></script>
 
 <script>
 // ===== TOOLBAR DE ACESSIBILIDADE =====
