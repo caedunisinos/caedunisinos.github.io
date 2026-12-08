@@ -20,7 +20,58 @@ function carregarPreferencias() {
   if (nivel > 0) body.classList.add(`tamanho-fonte-${nivel}`);
 }
 
-// ===== TOOLBAR DE ACESSIBILIDADE + BARRA DE BUSCA + SKIP LINK =====
+// ===== BARRA DE BUSCA GLOBAL (CAED) =====
+// Insere uma barra de busca fixa abaixo do menu em todas as páginas.
+// Usa position:fixed com top dinâmico para garantir visibilidade.
+function inserirBarraBusca() {
+  if (document.getElementById('caed-search-bar')) return;
+
+  const nav = document.getElementById('nav') || document.querySelector('header');
+  if (!nav) {
+    console.warn('[Busca CAED] Nav não encontrada nesta página.');
+    return;
+  }
+
+  // Detecta altura real do nav
+  const navHeight = nav.offsetHeight || 68;
+
+  // Cria a barra
+  const bar = document.createElement('div');
+  bar.id = 'caed-search-bar';
+  bar.style.cssText = `
+    position: fixed;
+    top: ${navHeight}px;
+    left: 0;
+    right: 0;
+    z-index: 899;
+    background: rgba(69,10,18,.97);
+    border-bottom: 1px solid rgba(201,168,76,.2);
+    padding: .6rem 1rem;
+    backdrop-filter: blur(10px);
+    transition: top .2s ease;
+  `;
+  bar.innerHTML = `
+    <div style="max-width:1200px;margin:0 auto;display:flex;justify-content:flex-end;">
+      <form action="/pesquisa.html" method="get" role="search" style="display:flex;gap:.5rem;width:100%;max-width:420px;">
+        <input type="search" name="q" placeholder="Buscar no site do CAED..." aria-label="Buscar no site" required
+          style="flex:1;padding:.55rem 1rem;border:1px solid rgba(201,168,76,.3);border-radius:3px;background:rgba(0,0,0,.3);color:#F5EDD8;font-family:'EB Garamond',serif;font-size:.95rem;outline:none;">
+        <button type="submit" aria-label="Pesquisar"
+          style="background:#C9A84C;color:#450A12;border:none;border-radius:3px;padding:.55rem 1rem;cursor:pointer;font-size:.95rem;font-weight:700;">🔍</button>
+      </form>
+    </div>
+  `;
+
+  // Insere no início do body (fora do nav) para não ser afetado por overflow do nav
+  document.body.insertBefore(bar, document.body.firstChild);
+
+  // Ajusta o padding-top do body para não cobrir o conteúdo
+  const currentPadding = parseFloat(getComputedStyle(document.body).paddingTop) || 0;
+  document.body.style.paddingTop = (currentPadding + bar.offsetHeight) + 'px';
+
+  console.log('[Busca CAED] Barra inserida com sucesso. Altura:', bar.offsetHeight + 'px');
+}
+
+// ===== TOOLBAR DE ACESSIBILIDADE + SKIP LINK =====
 document.addEventListener('DOMContentLoaded', function() {
   // ---------- TOOLBAR DE ACESSIBILIDADE ----------
   const toggleBtn = document.getElementById('accessibility-toggle');
@@ -83,90 +134,7 @@ document.addEventListener('DOMContentLoaded', function() {
   }
 
   carregarPreferencias();
-
-  // ---------- BARRA DE BUSCA GLOBAL (CAED) ----------
-  // Executa imediatamente (sem DOMContentLoaded aninhado)
-  (function inserirBarraBusca() {
-    if (document.getElementById('caed-search-bar')) return;
-
-    const nav = document.getElementById('nav') || document.querySelector('header');
-    if (!nav) return;
-
-    const bar = document.createElement('div');
-    bar.id = 'caed-search-bar';
-    bar.className = 'caed-search-bar';
-    bar.innerHTML = `
-      <div class="caed-search-inner">
-        <form action="/pesquisa.html" method="get" role="search">
-          <input type="search" name="q" placeholder="Buscar no site do CAED..." aria-label="Buscar no site" required>
-          <button type="submit" aria-label="Pesquisar"><i class="fas fa-search"></i></button>
-        </form>
-      </div>
-    `;
-
-    nav.insertAdjacentElement('afterend', bar);
-
-    if (!document.getElementById('caed-search-bar-style')) {
-      const style = document.createElement('style');
-      style.id = 'caed-search-bar-style';
-      style.textContent = `
-        .caed-search-bar {
-          background: rgba(69,10,18,.97);
-          border-bottom: 1px solid rgba(201,168,76,.15);
-          padding: .6rem 1rem;
-          position: sticky;
-          top: 68px;
-          z-index: 899;
-        }
-        .caed-search-inner {
-          max-width: 1200px;
-          margin: 0 auto;
-          display: flex;
-          justify-content: flex-end;
-        }
-        .caed-search-bar form {
-          display: flex;
-          gap: .5rem;
-          width: 100%;
-          max-width: 420px;
-        }
-        .caed-search-bar input {
-          flex: 1;
-          padding: .55rem 1rem;
-          border: 1px solid rgba(201,168,76,.3);
-          border-radius: 3px;
-          background: rgba(0,0,0,.3);
-          color: #F5EDD8;
-          font-family: 'EB Garamond', serif;
-          font-size: .95rem;
-        }
-        .caed-search-bar input:focus {
-          outline: none;
-          border-color: #C9A84C;
-          box-shadow: 0 0 0 2px rgba(201,168,76,.15);
-        }
-        .caed-search-bar button {
-          background: #C9A84C;
-          color: #450A12;
-          border: none;
-          border-radius: 3px;
-          padding: .55rem 1rem;
-          cursor: pointer;
-          font-size: .9rem;
-          transition: background .2s;
-        }
-        .caed-search-bar button:hover {
-          background: #E4C87A;
-        }
-        @media (max-width: 600px) {
-          .caed-search-inner { justify-content: center; }
-          .caed-search-bar form { max-width: 100%; }
-          .caed-search-bar { top: 60px; }
-        }
-      `;
-      document.head.appendChild(style);
-    }
-  })();
+  inserirBarraBusca();
 
   // ---------- SKIP LINK ----------
   const skipLink = document.querySelector('.skip-link');
@@ -225,7 +193,7 @@ function readPageAloud() {
   }
   const mainContent = document.querySelector('main') || document.body;
   const clone = mainContent.cloneNode(true);
-  const removeSelectors = ['nav', 'footer', '.nav-menu', '.top-bar', '.footer-grid', '.visitor-counter', '#cookie-consent-banner'];
+  const removeSelectors = ['nav', 'footer', '.nav-menu', '.top-bar', '.footer-grid', '.visitor-counter', '#cookie-consent-banner', '#caed-search-bar'];
   removeSelectors.forEach(selector => {
     const elements = clone.querySelectorAll(selector);
     elements.forEach(el => el.remove());
@@ -332,6 +300,8 @@ document.addEventListener('DOMContentLoaded', function() {
       window.location.href = '/loja.html';
     } else if (cmd.includes('início') || cmd.includes('pagina inicial') || cmd.includes('home')) {
       window.location.href = '/index.html';
+    } else if (cmd.includes('buscar') || cmd.includes('pesquisar')) {
+      window.location.href = '/pesquisa.html';
     } else if (cmd.includes('voltar')) {
       history.back();
     }
@@ -382,7 +352,7 @@ document.addEventListener('DOMContentLoaded', function() {
     // --- Ajuda ---
     else if (cmd.includes('ajuda') || cmd.includes('comandos') || cmd.includes('o que posso dizer')) {
       if (statusEl) {
-        statusEl.textContent = '💡 Comandos: "Ir para notícias", "Ir para loja", "Início", "Voltar", "Modo escuro", "Modo claro", "Alto contraste", "Contraste normal", "Aumentar fonte", "Diminuir fonte", "Fonte padrão", "Fonte dislexia".';
+        statusEl.textContent = '💡 Comandos: "Ir para notícias", "Ir para loja", "Buscar", "Início", "Voltar", "Modo escuro", "Modo claro", "Alto contraste", "Contraste normal", "Aumentar fonte", "Diminuir fonte", "Fonte padrão", "Fonte dislexia".';
         statusEl.style.display = 'block';
         setTimeout(() => { if (!isListening) statusEl.style.display = 'none'; }, 6000);
       }
@@ -442,4 +412,4 @@ document.addEventListener('DOMContentLoaded', function() {
   });
 });
 
-console.log('♿ Acessibilidade e LGPD carregados com sucesso!');
+console.log('♿ Acessibilidade, Busca e LGPD carregados com sucesso!');
