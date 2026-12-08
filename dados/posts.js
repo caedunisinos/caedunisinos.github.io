@@ -376,6 +376,30 @@ const posts = [
     destaque: false,
     futuro: true
   },
+    {
+    titulo: "Retrospectiva CAED 2026: um ano de conquistas e transformações",
+    link: "https://caedunisinos.com.br/noticias/retrospectiva-caed-2026.html",
+    resumo: "Relembre os principais momentos de 2026 no CAED: eventos, conquistas, projetos inovadores e tudo que marcou o ano da Gestão A Mudança Precisa Continuar.",
+    data: "07/12/2026",
+    horario: "08:00",
+    categoria: "institucional",
+    categoriaLabel: "🎄 Retrospectiva CAED",
+    imagem: "https://raw.githubusercontent.com/caedunisinos/caedunisinos.github.io/main/noticias/noticias_imagens/retrospectiva-caed-2026.jpg",
+    destaque: true,
+    futuro: false
+  },
+  {
+    titulo: "Dia da Justiça: Celebrando o Poder Judiciário e a Democracia",
+    link: "https://caedunisinos.com.br/noticias/dia-da-justica-2026.html",
+    resumo: "Neste 8 de dezembro, o CAED celebra o Dia da Justiça, homenageando os profissionais do Direito e refletindo sobre a evolução do Poder Judiciário brasileiro.",
+    data: "08/12/2026",
+    horario: "08:00",
+    categoria: "institucional",
+    categoriaLabel: "⚖️ Dia da Justiça",
+    imagem: "https://raw.githubusercontent.com/caedunisinos/caedunisinos.github.io/main/noticias/noticias_imagens/dia-da-justica-caed-unisinos.jpg",
+    destaque: true,
+    futuro: false
+  },
 
   // ==========================================================
   //  📅 LONGO PRAZO — 2027
