@@ -1,0 +1,910 @@
+<!DOCTYPE html>
+<!--
+  Design & Desenvolvimento: Fábio Wlademir
+  https://f2suporte.blogspot.com/2025/07/fabio-wlademir-especialista-em-ti-noc.html
+  https://linkedin.com/in/fabiowlademir | https://instagram.com/fabiowlademirrs
+  CAED – Direito UNISINOS © 2026
+-->
+<html lang="pt-BR" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>CAED Unisinos – Centro Acadêmico de Direito | São Leopoldo RS</title>
+<meta name="description" content="CAED – Centro Acadêmico de Estudantes de Direito da UNISINOS. Representação estudantil, notícias, simulados para estudo, loja oficial (Coleção Inverno 2026) e carteirinha estudantil. Campus São Leopoldo e Porto Alegre."/>
+<meta name="keywords" content="CAED, CAED Unisinos, centro acadêmico direito unisinos, caed unisinos são leopoldo, centro acadêmico direito, estudantes direito unisinos, simulados para estudo, carteirinha estudantil, meia entrada unisinos, gestão CAED 2026, direito unisinos porto alegre"/>
+<meta name="author" content="CAED – Centro Acadêmico de Estudantes de Direito da UNISINOS"/>
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"/>
+<meta name="geo.region" content="BR-RS"/>
+<meta name="geo.placename" content="São Leopoldo, Rio Grande do Sul, Brasil"/>
+<meta name="geo.position" content="-29.7603;-51.1481"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://caedunisinos.com.br/"/>
+<meta property="og:title" content="CAED Unisinos – Centro Acadêmico de Direito"/>
+<meta property="og:description" content="Representação estudantil, notícias, simulados para estudo, loja oficial (Coleção Inverno 2026) e carteirinha estudantil. CAED Direito UNISINOS – São Leopoldo e Porto Alegre."/>
+<meta property="og:locale" content="pt_BR"/>
+<meta property="og:site_name" content="CAED Unisinos"/>
+<meta property="og:image" content="https://caedunisinos.com.br/imagens/logo_caed.jpeg"/>
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="CAED Unisinos – Centro Acadêmico de Direito"/>
+<meta name="twitter:description" content="Centro Acadêmico de Estudantes de Direito da UNISINOS. Representação, notícias, simulados para estudo, loja oficial Coleção Inverno 2026 e carteirinha."/>
+<meta name="twitter:image" content="https://caedunisinos.com.br/imagens/logo_caed.jpeg"/>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"EducationalOrganization","name":"CAED – Centro Acadêmico de Estudantes de Direito da UNISINOS","alternateName":["CAED Unisinos","CAED Direito Unisinos"],"description":"Centro Acadêmico de Estudantes de Direito da UNISINOS, representando estudantes nos campi de São Leopoldo e Porto Alegre.","url":"https://caedunisinos.com.br/","email":"contato@caedunisinos.com.br","telephone":"+55-51-99731-1502","sameAs":["https://www.instagram.com/caed_unisinos/","https://wa.me/5551997311502","https://linktr.ee/caed"],"address":{"@type":"PostalAddress","streetAddress":"Avenida Unisinos, 950 – Cristo Rei, Sala E05, Sala 205","addressLocality":"São Leopoldo","addressRegion":"RS","postalCode":"93022-750","addressCountry":"BR"},"parentOrganization":{"@type":"CollegeOrUniversity","name":"UNISINOS – Universidade do Vale do Rio dos Sinos","url":"https://www.unisinos.br"}}
+</script>
+<link rel="stylesheet" href="/acessibilidade.css">
+<link rel="canonical" href="https://caedunisinos.com.br/">
+<link rel="icon" type="image/png" href="data:image/png;base64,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"/>
+<link rel="apple-touch-icon" href="data:image/png;base64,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"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<link rel="stylesheet" href="/css/chatbot-widget.css">
+
+<style>
+:root{--brd:#6B0F1A;--brd-dk:#450A12;--brd-lt:#8B1A28;--gold:#C9A84C;--gold-lt:#E4C87A;--gold-dk:#9A7A30;--cream:#F5EDD8;--cream-dk:#E0D0B0;--dark:#180810;--dark2:#221218}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'EB Garamond',serif;background:var(--dark);color:var(--cream);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");pointer-events:none;z-index:9999}
+
+/* NAV */
+#nav{position:fixed;top:0;left:0;right:0;z-index:900;background:rgba(69,10,18,0.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,168,76,0.2);transition:box-shadow .3s}
+#nav.scrolled{box-shadow:0 4px 30px rgba(0,0,0,0.6)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 2rem;height:68px;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.8rem}
+.nav-brand-shield{width:38px;height:38px;background:var(--gold);clip-path:polygon(50% 0%,100% 15%,100% 65%,50% 100%,0% 65%,0% 15%);display:flex;align-items:center;justify-content:center;font-size:1rem;font-weight:900;color:var(--brd-dk)}
+.nav-brand-txt{line-height:1.1}
+.nav-brand-txt strong{display:block;font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:900;color:var(--gold);letter-spacing:.08em}
+.nav-brand-txt span{font-family:'Montserrat',sans-serif;font-size:.52rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(201,168,76,.6)}
+.nav-links{display:flex;gap:.1rem;list-style:none}
+.nav-links a{font-family:'Montserrat',sans-serif;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--cream-dk);padding:.5rem .8rem;border-radius:2px;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--gold);background:rgba(201,168,76,.08)}
+.nav-links a.sim-lnk{color:var(--gold-lt)}
+.nav-dropdown{position:relative}
+.nav-dropdown>a{display:flex;align-items:center;gap:.35rem}
+.nav-dropdown>a::after{content:'▾';font-size:.55rem;opacity:.7;transition:transform .25s}
+.nav-dropdown:hover>a::after,.nav-dropdown.open>a::after{transform:rotate(-180deg)}
+.nav-dropdown-menu{display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);background:rgba(45,8,14,0.98);border:1px solid rgba(201,168,76,.22);border-radius:3px;min-width:210px;padding:.4rem 0;box-shadow:0 12px 40px rgba(0,0,0,.55);z-index:999}
+.nav-dropdown-menu::before{content:'';position:absolute;top:-6px;left:50%;transform:translateX(-50%);border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:6px solid rgba(201,168,76,.22)}
+.nav-dropdown-menu::after{content:'';position:absolute;top:-5px;left:50%;transform:translateX(-50%);border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:6px solid rgba(45,8,14,0.98)}
+.nav-dropdown-menu a{display:block;font-family:'Montserrat',sans-serif;font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;font-weight:500;color:var(--cream-dk);padding:.65rem 1.3rem;transition:color .2s,background .2s;white-space:nowrap}
+.nav-dropdown-menu a:hover{color:var(--gold);background:rgba(201,168,76,.07)}
+.nav-dropdown:hover .nav-dropdown-menu{display:block}
+.nav-mobile-dropdown-toggle{display:flex;justify-content:space-between;align-items:center;font-family:'Montserrat',sans-serif;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--cream-dk);padding:.75rem 0;border-bottom:1px solid rgba(201,168,76,.1);cursor:pointer;background:none;border-top:none;border-left:none;border-right:none;width:100%;text-align:left}
+.nav-mobile-dropdown-toggle::after{content:'▾';font-size:.6rem;opacity:.6;transition:transform .25s}
+.nav-mobile-dropdown-toggle.open::after{transform:rotate(-180deg)}
+.nav-mobile-sub{display:none;padding-left:1rem}
+.nav-mobile-sub.open{display:flex;flex-direction:column}
+.nav-mobile-sub a{font-size:.72rem;padding:.55rem 0;border-bottom:1px solid rgba(201,168,76,.07)}
+.nav-loja-btn{font-family:'Montserrat',sans-serif;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;background:var(--gold);color:var(--brd-dk);padding:.6rem 1.3rem;border-radius:2px;transition:background .2s,transform .2s}
+.nav-loja-btn:hover{background:var(--gold-lt);transform:translateY(-1px)}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--gold);transition:all .3s}
+.nav-mobile{display:none;flex-direction:column;background:var(--brd-dk);padding:1rem 2rem 1.5rem;border-top:1px solid rgba(201,168,76,.15)}
+.nav-mobile a{font-family:'Montserrat',sans-serif;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--cream-dk);padding:.75rem 0;border-bottom:1px solid rgba(201,168,76,.1)}
+.nav-mobile a.sim-lnk{color:var(--gold-lt)}
+.nav-mobile.open{display:flex}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(ellipse at 20% 50%,rgba(139,26,40,.6) 0%,transparent 60%),radial-gradient(ellipse at 80% 30%,rgba(107,15,26,.4) 0%,transparent 50%),var(--dark);padding-top:68px}
+.hero-orn{position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 79px,rgba(201,168,76,.04) 80px),repeating-linear-gradient(90deg,transparent,transparent 79px,rgba(201,168,76,.03) 80px);pointer-events:none}
+.hero-bgt{position:absolute;font-family:'Playfair Display',serif;font-size:clamp(14rem,28vw,26rem);font-weight:900;color:transparent;-webkit-text-stroke:1px rgba(201,168,76,.05);user-select:none;pointer-events:none;top:50%;transform:translateY(-50%);white-space:nowrap}
+.hero-content{position:relative;z-index:2;padding:2rem;animation:fadeUp .9s ease both}
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.hero-pill{display:inline-flex;align-items:center;gap:.6rem;font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(201,168,76,.35);padding:.45rem 1.3rem;border-radius:100px;margin-bottom:2.2rem}
+.hero-pill::before,.hero-pill::after{content:'◆';font-size:.45rem;opacity:.6}
+.hero-logo-wrap{width:180px;height:180px;margin:0 auto 2.2rem;position:relative}
+.hero-logo-wrap::before{content:'';position:absolute;inset:-8px;border-radius:50%;border:2px solid transparent;border-top-color:var(--gold);border-right-color:rgba(201,168,76,.3);animation:spinRing 8s linear infinite}
+.hero-logo-wrap::after{content:'';position:absolute;inset:-16px;border-radius:50%;border:1px solid rgba(201,168,76,.15);animation:spinRing 14s linear infinite reverse}
+.hero-logo-img{width:100%;height:100%;object-fit:cover;border-radius:50%;border:3px solid var(--gold);box-shadow:0 0 0 6px rgba(201,168,76,.08),0 0 40px rgba(201,168,76,.25),0 8px 32px rgba(0,0,0,.5);animation:heroLogoIn 1.2s cubic-bezier(0.34,1.56,0.64,1) both,floatY 5s ease-in-out 1.2s infinite}
+@keyframes heroLogoIn{0%{opacity:0;transform:scale(0.3) rotate(-15deg);filter:blur(8px)}60%{opacity:1;filter:blur(0)}80%{transform:scale(1.06) rotate(2deg)}100%{transform:scale(1) rotate(0deg)}}
+@keyframes floatY{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes spinRing{to{transform:rotate(360deg)}}
+.hero-title{font-family:'Playfair Display',serif;font-size:clamp(3.8rem,9vw,7.5rem);font-weight:900;color:var(--gold);line-height:.88;letter-spacing:-.03em;text-shadow:0 2px 40px rgba(201,168,76,.25);margin-bottom:.6rem}
+.hero-tagline{font-family:'Montserrat',sans-serif;font-size:clamp(.65rem,1.5vw,.85rem);letter-spacing:.4em;text-transform:uppercase;color:rgba(201,168,76,.65);margin-bottom:2rem}
+.hero-rule{width:60px;height:1px;background:linear-gradient(to right,transparent,var(--gold),transparent);margin:0 auto 1.8rem}
+.hero-desc{font-size:clamp(1.05rem,2vw,1.25rem);font-style:italic;color:var(--cream-dk);line-height:1.75;max-width:560px;margin:0 auto 3rem}
+.hero-btns{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap}
+.btn{font-family:'Montserrat',sans-serif;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;padding:.9rem 2rem;border-radius:2px;border:none;cursor:pointer;transition:all .25s;display:inline-block;text-align:center}
+.btn-gold{background:var(--gold);color:var(--brd-dk)}
+.btn-gold:hover{background:var(--gold-lt);transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,168,76,.3)}
+.btn-ghost{background:transparent;color:var(--gold);border:1px solid rgba(201,168,76,.5)}
+.btn-ghost:hover{background:rgba(201,168,76,.08);transform:translateY(-2px)}
+.hero-scroll{position:absolute;bottom:2.5rem;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:.5rem;font-family:'Montserrat',sans-serif;font-size:.55rem;letter-spacing:.25em;text-transform:uppercase;color:rgba(201,168,76,.35);animation:scb 2.5s ease-in-out infinite}
+.hero-scroll::after{content:'';display:block;width:1px;height:40px;background:linear-gradient(to bottom,rgba(201,168,76,.4),transparent)}
+@keyframes scb{0%,100%{transform:translateX(-50%) translateY(0)}50%{transform:translateX(-50%) translateY(7px)}}
+
+/* STATS */
+.stats-bar{background:var(--brd-dk);border-top:1px solid rgba(201,168,76,.15);border-bottom:1px solid rgba(201,168,76,.15);padding:1.5rem 2rem}
+.stats-bar-inner{max-width:900px;margin:0 auto;display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;gap:1.5rem}
+.stat-item{text-align:center}
+.stat-num{font-family:'Playfair Display',serif;font-size:2rem;font-weight:700;color:var(--gold);line-height:1}
+.stat-label{font-family:'Montserrat',sans-serif;font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(201,168,76,.5);margin-top:.3rem}
+.stat-sep{width:1px;height:40px;background:rgba(201,168,76,.2)}
+
+/* SECTIONS */
+section{padding:6rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.sec-label{font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:.8rem;display:flex;align-items:center;gap:.8rem}
+.sec-label::before{content:'';display:block;width:24px;height:1px;background:var(--gold)}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--cream);line-height:1.15;margin-bottom:1.2rem}
+.sec-title em{color:var(--gold);font-style:normal}
+.sec-lead{font-size:1.15rem;color:var(--cream-dk);line-height:1.75;max-width:620px}
+hr.ornament{border:none;height:1px;background:linear-gradient(to right,transparent,rgba(201,168,76,.3),transparent);margin:0}
+
+/* SOBRE */
+#sobre{background:var(--dark2)}
+.sobre-grid{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.sobre-card{background:linear-gradient(135deg,var(--brd) 0%,var(--brd-dk) 100%);border:1px solid rgba(201,168,76,.2);border-radius:4px;padding:3rem;text-align:center;position:relative;overflow:hidden}
+.sobre-card::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(201,168,76,.08) 0%,transparent 65%)}
+.sobre-card-title{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:700;color:var(--gold);margin-bottom:.5rem}
+.sobre-card-sub{font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.25em;text-transform:uppercase;color:rgba(201,168,76,.55)}
+.sobre-accent{position:absolute;bottom:-1.5rem;right:-1.5rem;background:var(--gold);color:var(--brd-dk);padding:1.2rem 1.5rem;border-radius:3px;font-family:'Montserrat',sans-serif}
+.sobre-accent-num{font-size:1.8rem;font-weight:700;line-height:1}
+.sobre-accent-txt{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;margin-top:.2rem}
+.sobre-text p{font-size:1.1rem;line-height:1.8;color:var(--cream-dk);margin-bottom:1.25rem}
+.missao-list{list-style:none;margin-top:2rem}
+.missao-list li{display:flex;gap:1rem;font-size:1.05rem;color:var(--cream-dk);padding:.85rem 0;border-bottom:1px solid rgba(201,168,76,.1)}
+.missao-list li:last-child{border:none}
+.missao-list .icon{color:var(--gold);flex-shrink:0;margin-top:2px}
+
+/* GESTÃO */
+#gestao{background:var(--dark)}
+.gestao-intro{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:2rem;margin-bottom:3.5rem}
+.gestao-badge{display:inline-block;background:rgba(201,168,76,.12);border:1px solid rgba(201,168,76,.3);color:var(--gold);font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;padding:.45rem 1rem;border-radius:100px;margin-bottom:1rem}
+.gestao-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:1rem}
+.membro-card{background:var(--brd-dk);border:1px solid rgba(201,168,76,.1);border-radius:4px;padding:1rem;text-align:center;transition:all .3s ease;cursor:pointer;display:block}
+.membro-card:hover{transform:translateY(-3px);border-color:rgba(201,168,76,.3);box-shadow:0 4px 20px rgba(0,0,0,.3)}
+.membro-card img{width:75px;height:75px;border-radius:50%;object-fit:cover;border:2px solid rgba(201,168,76,.2);margin-bottom:.6rem;display:block;margin-left:auto;margin-right:auto}
+.membro-card h4{font-family:'Playfair Display',serif;font-size:.85rem;color:var(--cream);margin:.2rem 0}
+.membro-card .semestre{font-family:'Montserrat',sans-serif;font-size:.55rem;color:rgba(201,168,76,.5);letter-spacing:.05em}
+
+/* NOTICIAS */
+#noticias{background:var(--dark2)}
+.noticias-header{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.5rem;margin-bottom:3rem}
+.noticias-grid{display:grid;grid-template-columns:2fr 1fr;grid-template-rows:auto auto;gap:1.5rem}
+.noticia-card{background:var(--brd-dk);border:1px solid rgba(201,168,76,.12);border-radius:3px;overflow:hidden;transition:border-color .3s,transform .3s;cursor:pointer;display:block;color:inherit;text-decoration:none}
+.noticia-card:hover{border-color:rgba(201,168,76,.4);transform:translateY(-3px)}
+.noticia-img{aspect-ratio:16/7;background:linear-gradient(135deg,var(--brd) 0%,var(--brd-lt) 50%,var(--brd-dk) 100%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.noticia-img::after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(24,8,16,.7) 0%,transparent 60%);pointer-events:none}
+.noticia-img img{width:100%;height:100%;object-fit:cover;display:block}
+.noticia-card.small .noticia-img{aspect-ratio:16/8}
+.noticia-body{padding:1.5rem}
+.noticia-meta{display:flex;gap:1rem;align-items:center;margin-bottom:.75rem}
+.noticia-cat{font-family:'Montserrat',sans-serif;font-size:.55rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:600}
+.noticia-data{font-family:'Montserrat',sans-serif;font-size:.6rem;color:rgba(201,168,76,.4)}
+.noticia-titulo{font-family:'Playfair Display',serif;font-size:1.25rem;font-weight:700;color:var(--cream);line-height:1.3;margin-bottom:.7rem}
+.noticia-card.small .noticia-titulo{font-size:1rem}
+.noticia-resumo{font-size:.95rem;color:var(--cream-dk);line-height:1.65}
+.noticia-card.small .noticia-resumo{display:none}
+.noticia-card.featured{grid-row:1/3}
+.noticia-card.featured .noticia-img{aspect-ratio:16/9}
+.noticia-card.featured .noticia-titulo{font-size:1.6rem}
+.noticia-card.featured .noticia-resumo{display:block}
+
+/* SIMULADOS */
+#simulados-banner{background:var(--dark)}
+.sim-banner-box{background:linear-gradient(135deg,var(--brd-dk) 0%,#2a0810 100%);border:1px solid rgba(201,168,76,.25);border-radius:6px;padding:3.5rem 4rem;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:2.5rem;position:relative;overflow:hidden}
+.sim-banner-box::before{content:'⚖';position:absolute;right:2rem;top:50%;transform:translateY(-50%);font-size:10rem;opacity:.04;pointer-events:none}
+.sim-banner-txt h2{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3vw,2.6rem);font-weight:700;color:var(--cream);margin-bottom:1rem}
+.sim-banner-txt h2 em{color:var(--gold);font-style:normal}
+.sim-banner-txt p{font-size:1.05rem;color:var(--cream-dk);line-height:1.7;max-width:540px}
+.sim-materias{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.sim-tag{font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.2);color:var(--gold);padding:.3rem .8rem;border-radius:100px}
+.sim-banner-cta{flex-shrink:0}
+.btn-sim{display:inline-flex;flex-direction:column;align-items:center;gap:.3rem;font-family:'Montserrat',sans-serif;font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;background:var(--gold);color:var(--brd-dk);padding:1rem 2.2rem;border-radius:3px;border:none;cursor:pointer;transition:all .25s;white-space:nowrap;text-decoration:none}
+.btn-sim:hover{background:var(--gold-lt);transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,168,76,.3)}
+.btn-sim-sub{font-size:.52rem;letter-spacing:.1em;font-weight:400;opacity:.65}
+
+/* LOJA */
+#loja{background:var(--dark2)}
+.loja-header{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:1.5rem;margin-bottom:3rem}
+.produtos-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.5rem;margin-bottom:3rem}
+.produto-card{background:var(--brd-dk);border:1px solid rgba(201,168,76,.12);border-radius:4px;overflow:hidden;transition:transform .3s,border-color .3s,box-shadow .3s}
+.produto-card:hover{transform:translateY(-6px);border-color:rgba(201,168,76,.45);box-shadow:0 16px 40px rgba(0,0,0,.4)}
+.produto-img{aspect-ratio:1;background:linear-gradient(145deg,#3a0c18 0%,#1e0810 100%);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+.produto-img svg{width:72%;height:72%}
+.produto-info{padding:1.2rem 1.4rem}
+.produto-nome{font-family:'Playfair Display',serif;font-size:1.1rem;font-weight:700;color:var(--cream);margin-bottom:.3rem}
+.produto-desc{font-size:.9rem;color:rgba(224,208,176,.6);margin-bottom:1rem;line-height:1.5}
+.produto-footer{display:flex;align-items:center;justify-content:space-between}
+.produto-preco{font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:700;color:var(--gold)}
+.produto-comprar{font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;background:var(--gold);color:var(--brd-dk);border:none;cursor:pointer;padding:.55rem 1rem;border-radius:2px;transition:background .2s;text-decoration:none}
+.produto-comprar:hover{background:var(--gold-lt)}
+
+/* CONTATO */
+#contato{background:var(--dark)}
+.contato-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:5rem;align-items:start}
+.contato-item{display:flex;gap:1.2rem;margin-bottom:2rem;align-items:flex-start}
+.contato-icon{width:48px;height:48px;background:rgba(201,168,76,.1);border:1px solid rgba(201,168,76,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;color:var(--gold)}
+.contato-item-txt strong{display:block;font-family:'Montserrat',sans-serif;font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:.35rem}
+.contato-item-txt p{font-size:1rem;color:var(--cream-dk);line-height:1.6}
+.contato-socials{display:flex;gap:.75rem;margin-top:2.5rem}
+.social-btn{width:44px;height:44px;background:rgba(201,168,76,.08);border:1px solid rgba(201,168,76,.2);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.1rem;color:var(--gold);transition:all .2s;text-decoration:none}
+.social-btn:hover{background:var(--gold);color:var(--brd-dk);transform:translateY(-2px)}
+.contato-form{background:var(--brd-dk);border:1px solid rgba(201,168,76,.15);border-radius:4px;padding:2.5rem}
+.form-title{font-family:'Playfair Display',serif;font-size:1.5rem;color:var(--cream);margin-bottom:1.8rem}
+.form-group{margin-bottom:1.2rem}
+.form-group label{display:block;font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(201,168,76,.6);margin-bottom:.5rem}
+.form-group input,.form-group textarea,.form-group select{width:100%;background:rgba(0,0,0,.25);border:1px solid rgba(201,168,76,.15);border-radius:2px;padding:.85rem 1rem;color:var(--cream);font-family:'EB Garamond',serif;font-size:1rem;transition:border-color .2s;outline:none}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:rgba(201,168,76,.5)}
+.form-group textarea{height:110px;resize:vertical}
+.form-group select option{background:var(--brd-dk)}
+
+/* FOOTER */
+footer{background:var(--brd-dk);border-top:1px solid rgba(201,168,76,.15);padding:4rem 2rem 2rem}
+.footer-inner{max-width:1100px;margin:0 auto}
+.footer-top{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:3rem;margin-bottom:3rem;padding-bottom:3rem;border-bottom:1px solid rgba(201,168,76,.1)}
+.footer-brand strong{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:900;color:var(--gold);display:block;margin-bottom:.3rem}
+.footer-sub{font-family:'Montserrat',sans-serif;font-size:.55rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(201,168,76,.4);display:block;margin-bottom:1rem}
+.footer-brand p{font-size:.95rem;color:rgba(224,208,176,.55);line-height:1.7}
+.footer-col h4{font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);margin-bottom:1.2rem}
+.footer-col ul{list-style:none}
+.footer-col ul li{margin-bottom:.6rem}
+.footer-col ul li a{font-size:.9rem;color:rgba(224,208,176,.5);transition:color .2s}
+.footer-col ul li a:hover{color:var(--gold)}
+.footer-dev-strip{border-top:1px solid rgba(201,168,76,.1);padding-top:1.5rem;margin-bottom:1rem;display:flex;align-items:center;justify-content:center;gap:1rem;flex-wrap:wrap}
+.footer-dev-label{font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(201,168,76,.4)}
+.footer-dev-links{display:flex;gap:.75rem;align-items:center;flex-wrap:wrap}
+.footer-dev-links a{font-family:'Montserrat',sans-serif;font-size:.7rem;color:var(--gold);transition:color .2s;display:flex;align-items:center;gap:.3rem}
+.footer-dev-links a:hover{color:var(--gold-lt)}
+.footer-dev-sep{color:rgba(201,168,76,.2);font-size:.8rem}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-family:'Montserrat',sans-serif;font-size:.62rem;letter-spacing:.1em;color:rgba(201,168,76,.3)}
+.footer-bottom a{color:rgba(201,168,76,.5);transition:color .2s}
+.footer-bottom a:hover{color:var(--gold)}
+
+/* EXPLORE O CAED */
+#explore-caed{background:var(--dark);position:relative;overflow:hidden}
+#explore-caed::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0%,rgba(201,168,76,.06) 0%,transparent 60%);pointer-events:none}
+.explore-header{text-align:center;margin-bottom:3rem;position:relative;z-index:2}
+.explore-header .sec-label{justify-content:center}
+.explore-header .sec-label::before{display:none}
+.explore-header .sec-lead{margin:0 auto}
+.explore-tabs{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-bottom:2.5rem;position:relative;z-index:2}
+.explore-tab{font-family:'Montserrat',sans-serif;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;background:rgba(201,168,76,.06);border:1px solid rgba(201,168,76,.2);color:var(--cream-dk);padding:.6rem 1.3rem;border-radius:50px;cursor:pointer;transition:all .25s}
+.explore-tab:hover,.explore-tab.active{background:var(--gold);color:var(--brd-dk);border-color:var(--gold);transform:translateY(-2px);box-shadow:0 6px 20px rgba(201,168,76,.25)}
+.explore-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem;position:relative;z-index:2}
+.explore-card{display:flex;flex-direction:column;background:linear-gradient(135deg,rgba(69,10,18,.9),rgba(34,18,24,.9));border:1px solid rgba(201,168,76,.15);border-radius:8px;padding:1.8rem 1.5rem;text-decoration:none;transition:transform .3s ease,border-color .3s ease,box-shadow .3s ease;position:relative;overflow:hidden}
+.explore-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-lt));opacity:0;transition:opacity .3s}
+.explore-card:hover,.explore-card:focus-visible{transform:translateY(-6px);border-color:rgba(201,168,76,.5);box-shadow:0 16px 40px rgba(0,0,0,.5);outline:none}
+.explore-card:hover::before,.explore-card:focus-visible::before{opacity:1}
+.explore-icon{font-size:2.2rem;line-height:1;margin-bottom:1rem;display:block;transition:transform .3s}
+.explore-card:hover .explore-icon{transform:scale(1.15)}
+.explore-title{font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;color:var(--cream);margin-bottom:.5rem}
+.explore-desc{font-family:'Montserrat',sans-serif;font-size:.82rem;color:var(--cream-dk);line-height:1.55;flex:1}
+.explore-cta{font-family:'Montserrat',sans-serif;font-size:.62rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--gold);margin-top:1rem;display:flex;align-items:center;gap:.4rem;transition:gap .25s}
+.explore-card:hover .explore-cta{gap:.8rem}
+.explore-panel{display:none;animation:fadeIn .4s ease}
+.explore-panel.active{display:block}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.explore-highlight{text-align:center;margin-top:2.5rem;position:relative;z-index:2}
+.explore-highlight a{display:inline-flex;align-items:center;gap:.6rem;font-family:'Montserrat',sans-serif;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:var(--gold);border:1px solid rgba(201,168,76,.3);padding:.85rem 1.8rem;border-radius:50px;transition:all .25s}
+.explore-highlight a:hover{background:var(--gold);color:var(--brd-dk);transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,168,76,.3)}
+
+/* ACESSIBILIDADE */
+.skip-link:focus{top:10px !important;background:#0b251e;color:#c5a880;outline:2px solid #c5a880}
+body.alto-contraste{background:#000 !important;color:#fff !important}
+body.alto-contraste *{background:#000 !important;color:#fff !important;border-color:#fff !important}
+body.alto-contraste a{color:#ffdd57 !important}
+body.modo-escuro{background:#1a1a2e !important;color:#e2e8f0 !important}
+body.modo-escuro header,body.modo-escuro footer,body.modo-escuro section{background:#16213e !important;color:#e2e8f0 !important}
+body.tamanho-fonte-1{font-size:110% !important}
+body.tamanho-fonte-2{font-size:125% !important}
+body.tamanho-fonte-3{font-size:150% !important}
+body.fonte-dislexia{font-family:'OpenDyslexic','EB Garamond',serif !important}
+body.animacoes-reduzidas *{animation-duration:0.01ms !important;transition-duration:0.01ms !important}
+#accessibility-toggle{position:fixed;bottom:300px;left:20px;width:56px;height:56px;border-radius:50%;background:#0b251e;color:#c5a880;border:2px solid #c5a880;font-size:1.8rem;cursor:pointer;z-index:9998;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 15px rgba(0,0,0,0.3)}
+#accessibility-toolbar{position:fixed;bottom:370px;left:20px;background:rgba(11,37,30,0.97);backdrop-filter:blur(12px);padding:20px 16px;border-radius:12px;border:1px solid #c5a880;box-shadow:0 8px 30px rgba(0,0,0,0.5);z-index:9997;display:none;flex-direction:column;gap:12px;min-width:200px;max-width:220px}
+#accessibility-toolbar button{background:transparent;border:1px solid #cbd5e1;border-radius:6px;color:#e2e8f0;padding:6px 10px;font-size:0.8rem;cursor:pointer}
+#action-buttons{position:fixed;bottom:80px;left:20px;z-index:9998;display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+#action-buttons button{background:var(--gold);color:var(--brd-dk);border:none;border-radius:50px;padding:10px 20px;font-weight:700;font-size:0.8rem;cursor:pointer;display:flex;align-items:center;gap:8px;font-family:'Montserrat',sans-serif}
+#audio-reader-btn{background:#c5a880 !important;color:#0b251e !important}
+#audio-stop-btn{background:#6B0F1A !important;color:white !important;display:none}
+#voice-status{color:#e2e8f0;font-size:0.75rem;padding-left:8px;min-height:1.2em;max-width:200px;word-break:break-word}
+.whatsapp-float{position:fixed;bottom:130px;right:20px;z-index:9999;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:2.2rem;box-shadow:0 4px 20px rgba(37,211,102,0.4);transition:all .3s;text-decoration:none;animation:pulse-whatsapp 2s infinite}
+.whatsapp-float:hover{transform:scale(1.1);background:#1da851}
+@keyframes pulse-whatsapp{0%{box-shadow:0 0 0 0 rgba(37,211,102,0.5)}70%{box-shadow:0 0 0 15px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+@media(max-width:900px){
+  .sobre-grid,.contato-grid{grid-template-columns:1fr;gap:3rem}
+  .noticias-grid{grid-template-columns:1fr}
+  .noticia-card.featured{grid-row:auto}
+  .footer-top{grid-template-columns:1fr 1fr}
+  .nav-links,.nav-loja-btn{display:none}
+  .nav-toggle{display:flex}
+  .stat-sep{display:none}
+  .sim-banner-box{padding:2.5rem 2rem}
+}
+@media(max-width:600px){
+  section{padding:4rem 1.25rem}
+  .footer-top{grid-template-columns:1fr}
+  .hero-title{font-size:3.2rem}
+  .gestao-grid{grid-template-columns:repeat(2,1fr)}
+  #accessibility-toggle{bottom:250px !important}
+  #accessibility-toolbar{bottom:320px !important;left:10px !important;min-width:160px !important;max-width:180px !important}
+  #action-buttons{bottom:60px !important;left:10px !important;gap:8px !important}
+  #action-buttons button{padding:8px 14px !important;font-size:0.7rem !important}
+  #voice-status{font-size:0.65rem !important;max-width:160px !important}
+  .whatsapp-float{width:50px;height:50px;font-size:1.8rem;bottom:100px;right:15px}
+}
+</style>
+</head>
+<body>
+
+<a href="#main-content" class="skip-link" style="position:absolute;top:-999px;left:50%;transform:translateX(-50%);background:#0b251e;color:#c5a880;padding:12px 24px;border-radius:0 0 8px 8px;z-index:9999;font-weight:700;text-decoration:none;transition:top 0.3s;">♿ Pular para o conteúdo principal</a>
+
+<header id="nav" role="banner">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-brand" aria-label="CAED Direito UNISINOS">
+      <div class="nav-brand-shield" aria-hidden="true">⚖</div>
+      <div class="nav-brand-txt"><strong>CAED</strong><span>Direito Unisinos</span></div>
+    </a>
+    <ul class="nav-links" role="navigation" aria-label="Menu principal">
+      <li class="nav-dropdown">
+        <a href="#sobre" aria-haspopup="true" aria-expanded="false">CAED</a>
+        <div class="nav-dropdown-menu" role="menu">
+          <a href="/sobre.html" role="menuitem">Sobre o CAED</a>
+          <a href="/gestao.html" role="menuitem">Gestão 2026/1</a>
+          <a href="/gestoes-anteriores.html" role="menuitem">Gestões anteriores</a>
+          <a href="/prestacao-de-contas.html" role="menuitem">Prestação de Contas</a>
+          <a href="/transparencia.html" role="menuitem">Transparência</a>
+          <a href="/regulamentos.html" role="menuitem">Regulamentos</a>
+        </div>
+      </li>
+      <li><a href="/noticias.html">Notícias</a></li>
+      <li><a href="https://fabiowlademir.github.io/simuladosdireito/" target="_blank" rel="noopener" class="sim-lnk">Simulados ↗</a></li>
+      <li><a href="#contato">Contato</a></li>
+      <li><a href="/patrocinadores.html" style="color:var(--gold-lt);">⭐ Patrocinadores</a></li>
+      <li><a href="https://linktr.ee/caed" target="_blank" rel="noopener" style="color:var(--gold);" aria-label="Linktree CAED">🌿 Links</a></li>
+    </ul>
+    <a href="/loja.html" class="nav-loja-btn" aria-label="Loja oficial CAED">🛍 Loja</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="nav-mobile" id="navMobile">
+    <button class="nav-mobile-dropdown-toggle" id="caedMobileToggle">CAED</button>
+    <div class="nav-mobile-sub" id="caedMobileSub">
+      <a href="/sobre.html">Sobre o CAED</a>
+      <a href="/gestao.html">Gestão 2026/1</a>
+      <a href="/gestoes-anteriores.html">Gestões anteriores</a>
+      <a href="/prestacao-de-contas.html">Prestação de Contas</a>
+      <a href="/transparencia.html">Transparência</a>
+      <a href="/regulamentos.html">Regulamentos</a>
+    </div>
+    <a href="/noticias.html">Notícias</a>
+    <a href="https://fabiowlademir.github.io/simuladosdireito/" target="_blank" rel="noopener" class="sim-lnk">Simulados ↗</a>
+    <a href="/loja.html">🛍 Loja Oficial</a>
+    <a href="#contato">Contato</a>
+    <a href="/patrocinadores.html" style="color:var(--gold-lt);">⭐ Patrocinadores</a>
+    <a href="https://linktr.ee/caed" target="_blank" rel="noopener" style="color:var(--gold);">🌿 Linktree</a>
+  </nav>
+</header>
+
+<main id="main-content">
+<section id="hero" aria-label="Página inicial CAED">
+  <div class="hero-orn" aria-hidden="true"></div>
+  <div class="hero-bgt" aria-hidden="true">CAED</div>
+  <div class="hero-content">
+    <div class="hero-pill">Centro Acadêmico de Estudantes de Direito</div>
+    <div class="hero-logo-wrap" aria-hidden="true">
+      <img src="/imagens/logo_caed.jpeg" alt="Logo oficial CAED – Direito Unisinos" class="hero-logo-img"/>
+    </div>
+    <h1 class="hero-title">CAED</h1>
+    <p class="hero-tagline">Direito · Unisinos · São Leopoldo &amp; Porto Alegre</p>
+    <div class="hero-rule" aria-hidden="true"></div>
+    <p class="hero-desc">Somos o Centro Acadêmico de Estudantes de Direito da UNISINOS — sua voz, sua representação e seu espaço de luta dentro e fora das salas de aula.</p>
+    <div class="hero-btns">
+      <a href="#sobre" class="btn btn-gold">Conheça o CAED</a>
+      <a href="/noticias.html" class="btn btn-ghost">Ver Notícias</a>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">rolar</div>
+</section>
+
+<div class="stats-bar" aria-label="Números do CAED">
+  <div class="stats-bar-inner">
+    <div class="stat-item"><div class="stat-num">1000+</div><div class="stat-label">Seguidores</div></div>
+    <div class="stat-sep" aria-hidden="true"></div>
+    <div class="stat-item"><div class="stat-num">2026/1</div><div class="stat-label">Gestão Atual</div></div>
+    <div class="stat-sep" aria-hidden="true"></div>
+    <div class="stat-item"><div class="stat-num">200+</div><div class="stat-label">Carteirinhas Emitidas</div></div>
+    <div class="stat-sep" aria-hidden="true"></div>
+    <div class="stat-item"><div class="stat-num">2 Campi</div><div class="stat-label">SL &amp; Porto Alegre</div></div>
+  </div>
+</div>
+
+<!-- ===== EXPLORE O CAED ===== -->
+<section id="explore-caed" aria-labelledby="explore-h">
+  <div class="container">
+    <div class="explore-header">
+      <div class="sec-label">🧭 Navegue</div>
+      <h2 class="sec-title" id="explore-h">Explore o <em>CAED</em></h2>
+      <p class="sec-lead">Encontre rapidamente o que você procura. Navegue por nossas seções e descubra todos os recursos que preparamos para você.</p>
+    </div>
+
+    <div class="explore-tabs" role="tablist" aria-label="Categorias de navegação">
+      <button class="explore-tab active" role="tab" aria-selected="true" aria-controls="panel-jornada" data-target="jornada">🎓 Jornada Acadêmica</button>
+      <button class="explore-tab" role="tab" aria-selected="false" aria-controls="panel-caed" data-target="caed">🏛️ Descubra o CAED</button>
+      <button class="explore-tab" role="tab" aria-selected="false" aria-controls="panel-recursos" data-target="recursos">🛠️ Recursos e Serviços</button>
+      <button class="explore-tab" role="tab" aria-selected="false" aria-controls="panel-navegacao" data-target="navegacao">🗺️ Navegação Completa</button>
+    </div>
+
+    <div class="explore-panel active" id="panel-jornada" role="tabpanel">
+      <div class="explore-grid">
+        <a href="/noticias.html" class="explore-card"><span class="explore-icon" aria-hidden="true">📰</span><span class="explore-title">Notícias e Avisos</span><span class="explore-desc">Acompanhe as últimas atualizações, comunicados e novidades do curso.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/guia-do-estudante.html" class="explore-card"><span class="explore-icon" aria-hidden="true">🗺️</span><span class="explore-title">Guia do Estudante</span><span class="explore-desc">Tudo sobre a vida acadêmica na UNISINOS: calendário, dicas e recursos.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="https://fabiowlademir.github.io/simuladosdireito/" target="_blank" rel="noopener" class="explore-card"><span class="explore-icon" aria-hidden="true">📚</span><span class="explore-title">Simulados para Estudo</span><span class="explore-desc">Pratique para suas provas com nossos simulados gratuitos.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/vagas-estagio-direito.html" class="explore-card"><span class="explore-icon" aria-hidden="true">💼</span><span class="explore-title">Vagas de Estágio</span><span class="explore-desc">Oportunidades na área jurídica em Porto Alegre, São Leopoldo e região.</span><span class="explore-cta">Acessar →</span></a>
+      </div>
+    </div>
+
+    <div class="explore-panel" id="panel-caed" role="tabpanel">
+      <div class="explore-grid">
+        <a href="/sobre.html" class="explore-card"><span class="explore-icon" aria-hidden="true">🏛️</span><span class="explore-title">Sobre o CAED</span><span class="explore-desc">Nossa história, missão, valores e o que fazemos pelos estudantes.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/gestao.html" class="explore-card"><span class="explore-icon" aria-hidden="true">👥</span><span class="explore-title">Gestão 2026/1</span><span class="explore-desc">Conheça a equipe que representa você nesta gestão.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/transparencia.html" class="explore-card"><span class="explore-icon" aria-hidden="true">📊</span><span class="explore-title">Transparência</span><span class="explore-desc">Prestação de contas, relatórios e documentos oficiais.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/parceiros.html" class="explore-card"><span class="explore-icon" aria-hidden="true">🤝</span><span class="explore-title">Parceiros e Patrocinadores</span><span class="explore-desc">Quem apoia o CAED e fortalece a representação estudantil.</span><span class="explore-cta">Acessar →</span></a>
+      </div>
+    </div>
+
+    <div class="explore-panel" id="panel-recursos" role="tabpanel">
+      <div class="explore-grid">
+        <a href="/loja.html" class="explore-card"><span class="explore-icon" aria-hidden="true">🛍️</span><span class="explore-title">Loja Oficial</span><span class="explore-desc">Coleção Inverno 2026: camisetas, moletons, ecobag e kit chimarrão.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/noticias/carteirinha-estudantil-unisinos-como-solicitar.html" class="explore-card"><span class="explore-icon" aria-hidden="true">🆔</span><span class="explore-title">Carteirinha Estudantil</span><span class="explore-desc">Solicite a sua e garanta meia-entrada em eventos culturais.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/faq.html" class="explore-card"><span class="explore-icon" aria-hidden="true">❓</span><span class="explore-title">Perguntas Frequentes</span><span class="explore-desc">Respostas rápidas para as dúvidas mais comuns dos estudantes.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/ia.html" class="explore-card"><span class="explore-icon" aria-hidden="true">🤖</span><span class="explore-title">Assistente IA</span><span class="explore-desc">Tire dúvidas sobre Direito, Vade Mecum, loja e eventos com nossa IA.</span><span class="explore-cta">Acessar →</span></a>
+      </div>
+    </div>
+
+    <div class="explore-panel" id="panel-navegacao" role="tabpanel">
+      <div class="explore-grid">
+        <a href="/pesquisa.html" class="explore-card"><span class="explore-icon" aria-hidden="true">🔍</span><span class="explore-title">Buscar no Site</span><span class="explore-desc">Encontre rapidamente qualquer página ou conteúdo do CAED.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/sitemap.html" class="explore-card"><span class="explore-icon" aria-hidden="true">🗺️</span><span class="explore-title">Sitemap Completo</span><span class="explore-desc">Mapa com todas as páginas, notícias e produtos do site.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="https://linktr.ee/caed" target="_blank" rel="noopener" class="explore-card"><span class="explore-icon" aria-hidden="true">🌿</span><span class="explore-title">Linktree</span><span class="explore-desc">Todos os nossos links oficiais em um só lugar.</span><span class="explore-cta">Acessar →</span></a>
+        <a href="/index.html#contato" class="explore-card"><span class="explore-icon" aria-hidden="true">📱</span><span class="explore-title">Canais de Contato</span><span class="explore-desc">Fale conosco pelo WhatsApp, e-mail, Instagram ou LinkedIn.</span><span class="explore-cta">Acessar →</span></a>
+      </div>
+    </div>
+
+    <div class="explore-highlight">
+      <a href="/sitemap.html"><i class="fas fa-sitemap"></i> Ver todas as páginas do site</a>
+    </div>
+  </div>
+</section>
+
+<hr class="ornament"/>
+
+<section id="sobre" aria-labelledby="sobre-h">
+  <div class="container">
+    <div class="sobre-grid">
+      <div class="sobre-visual" aria-hidden="true">
+        <div class="sobre-card">
+          <div class="sobre-card-title">CAED</div>
+          <div class="sobre-card-sub">Centro Acadêmico de Estudantes de Direito</div>
+          <div class="sobre-accent">
+            <div class="sobre-accent-num">2026</div>
+            <div class="sobre-accent-txt">Gestão Atual</div>
+          </div>
+        </div>
+      </div>
+      <div class="sobre-text">
+        <div class="sec-label">Sobre o CAED</div>
+        <h2 class="sec-title" id="sobre-h">Nossa história é feita de <em>luta e representação</em></h2>
+        <p>O Centro Acadêmico de Estudantes de Direito da UNISINOS (CAED) representa os estudantes nos campi de São Leopoldo e Porto Alegre. Nossa missão é defender os interesses dos alunos, promover a integração entre os semestres e ampliar o acesso à cultura, ao conhecimento e à formação complementar.</p>
+        <p>Somos uma entidade plural: aqui há estudantes de direita e de esquerda, ricos e pobres, cotistas e não cotistas, todos com voz e participação. Não usamos a sigla do CAED como máscara para projetos político-partidários. Nossa luta é pela representação estudantil.</p>
+        <ul class="missao-list">
+          <li><span class="icon">✓</span> Defesa dos interesses dos estudantes, sem distinção.</li>
+          <li><span class="icon">✓</span> Promoção de eventos acadêmicos e culturais.</li>
+          <li><span class="icon">✓</span> Transparência e prestação de contas contínua.</li>
+          <li><span class="icon">✓</span> Acessibilidade e inclusão em todas as nossas ações.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="ornament"/>
+
+<section id="gestao" aria-labelledby="gestao-h">
+  <div class="container">
+    <div class="gestao-intro">
+      <div>
+        <span class="gestao-badge">Gestão 2026/1</span>
+        <h2 class="sec-title" id="gestao-h">A Mudança Precisa <em>Continuar</em></h2>
+      </div>
+      <a href="/gestao.html" class="btn btn-ghost">Conhecer a equipe completa</a>
+    </div>
+    <div class="gestao-grid">
+      <a href="/gestao.html#bio-adalgiso" class="membro-card">
+        <img src="/imagens/adalgiso-augusto.jpeg" alt="Adalgiso Augusto – Presidente do CAED Unisinos" loading="lazy"/>
+        <h4>Adalgiso Augusto</h4>
+        <div class="semestre">Presidente</div>
+      </a>
+      <a href="/gestao.html#bio-juliana" class="membro-card">
+        <img src="/imagens/juliana-reis.jpeg" alt="Juliana Reis – Vice-Presidente do CAED Unisinos" loading="lazy"/>
+        <h4>Juliana Reis</h4>
+        <div class="semestre">Vice-Presidente</div>
+      </a>
+      <a href="/gestao.html#bio-lara" class="membro-card">
+        <img src="/imagens/lara-porto.jpeg" alt="Lara Porto – Secretária-Geral do CAED Unisinos" loading="lazy"/>
+        <h4>Lara Porto</h4>
+        <div class="semestre">Secretária-Geral</div>
+      </a>
+      <a href="/gestao.html#bio-luis" class="membro-card">
+        <img src="/imagens/luis-lacerda.jpeg" alt="Luís Lacerda – Secretário de Assuntos Acadêmicos" loading="lazy"/>
+        <h4>Luís Lacerda</h4>
+        <div class="semestre">Assuntos Acadêmicos</div>
+      </a>
+      <a href="/gestao.html#bio-fabio" class="membro-card">
+        <img src="/imagens/fabio-wlademir.jpeg" alt="Fábio Wlademir – Secretário de Inovação e Tecnologia" loading="lazy"/>
+        <h4>Fábio Wlademir</h4>
+        <div class="semestre">Inovação e Tecnologia</div>
+      </a>
+      <a href="/gestao.html#bio-igor" class="membro-card">
+        <img src="/imagens/igor-tamiosso.jpeg" alt="Igor Tamiosso – 1º Secretário de Relacionamento" loading="lazy"/>
+        <h4>Igor Tamiosso</h4>
+        <div class="semestre">Relacionamento</div>
+      </a>
+      <a href="/gestao.html#bio-susane" class="membro-card">
+        <img src="/imagens/susane-almeida.jpeg" alt="Susane Almeida – 2ª Secretária de Relacionamento" loading="lazy"/>
+        <h4>Susane Almeida</h4>
+        <div class="semestre">Relacionamento</div>
+      </a>
+      <a href="/gestao.html#bio-caio" class="membro-card">
+        <img src="/imagens/caio-teixeira.jpeg" alt="Caio Teixeira – Secretário Campus POA" loading="lazy"/>
+        <h4>Caio Teixeira</h4>
+        <div class="semestre">Campus POA</div>
+      </a>
+      <a href="/gestao.html#bio-laura" class="membro-card">
+        <img src="/imagens/laura-jacoby.jpeg" alt="Laura Jacoby – Secretária Campus POA" loading="lazy"/>
+        <h4>Laura Jacoby</h4>
+        <div class="semestre">Campus POA</div>
+      </a>
+      <a href="/gestao.html#bio-mariana" class="membro-card">
+        <img src="/imagens/mariana-hackmann.jpeg" alt="Mariana Hackmann – Secretária Campus POA" loading="lazy"/>
+        <h4>Mariana Hackmann</h4>
+        <div class="semestre">Campus POA</div>
+      </a>
+      <a href="/gestao.html#bio-raquel" class="membro-card">
+        <img src="/imagens/raquel-vitoria.jpeg" alt="Raquel Vitória – Secretária de Esportes" loading="lazy"/>
+        <h4>Raquel Vitória</h4>
+        <div class="semestre">Esportes</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<hr class="ornament"/>
+
+<section id="noticias" aria-labelledby="noticias-h">
+  <div class="container">
+    <div class="noticias-header">
+      <div>
+        <div class="sec-label">Fique por dentro</div>
+        <h2 class="sec-title" id="noticias-h">Últimas <em>Notícias</em></h2>
+      </div>
+      <a href="/noticias.html" class="btn btn-ghost">Ver todas</a>
+    </div>
+    <div class="noticias-grid">
+      <a href="/noticias/nota-caed-critica-ofensa-responsabilidade.html" class="noticia-card featured">
+        <div class="noticia-img">
+          <img src="https://raw.githubusercontent.com/caedunisinos/caedunisinos.github.io/main/noticias/noticias_imagens/1_caed-nota-repudio-dce-unisinos-2026.jpg" alt="Nota de Repúdio do CAED" loading="lazy"/>
+        </div>
+        <div class="noticia-body">
+          <div class="noticia-meta"><span class="noticia-cat">Nota Oficial</span><span class="noticia-data">03/11/2026</span></div>
+          <h3 class="noticia-titulo">Sobre crítica, ofensa e responsabilidade: uma nota do CAED Unisinos</h3>
+          <p class="noticia-resumo">O CAED reafirma seu compromisso com o debate e a pluralidade, mas não aceitará ofensas nominais e imputações sem prova como crítica.</p>
+        </div>
+      </a>
+      <a href="/noticias/retrospectiva-caed-2026.html" class="noticia-card small">
+        <div class="noticia-img">
+          <img src="https://raw.githubusercontent.com/caedunisinos/caedunisinos.github.io/main/noticias/noticias_imagens/retrospectiva-caed-2026.jpg" alt="Retrospectiva CAED 2026" loading="lazy"/>
+        </div>
+        <div class="noticia-body">
+          <div class="noticia-meta"><span class="noticia-cat">Retrospectiva</span><span class="noticia-data">07/12/2026</span></div>
+          <h3 class="noticia-titulo">Retrospectiva CAED 2026: um ano de conquistas</h3>
+        </div>
+      </a>
+      <a href="/noticias/dia-da-justica-2026.html" class="noticia-card small">
+        <div class="noticia-img">
+          <img src="https://raw.githubusercontent.com/caedunisinos/caedunisinos.github.io/main/noticias/noticias_imagens/dia-da-justica-caed-unisinos.jpg" alt="Dia da Justiça" loading="lazy"/>
+        </div>
+        <div class="noticia-body">
+          <div class="noticia-meta"><span class="noticia-cat">Dia da Justiça</span><span class="noticia-data">08/12/2026</span></div>
+          <h3 class="noticia-titulo">Dia da Justiça: Celebrando o Poder Judiciário e a Democracia</h3>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<hr class="ornament"/>
+
+<section id="simulados-banner" aria-labelledby="simulados-h">
+  <div class="container">
+    <div class="sim-banner-box">
+      <div class="sim-banner-txt">
+        <h2 id="simulados-h">Pratique com <em>Simulados para Estudo</em></h2>
+        <p>Simulados gratuitos, correção comentada e as principais disciplinas do curso. Tudo em um só lugar, feito por estudantes para estudantes.</p>
+        <div class="sim-materias">
+          <span class="sim-tag">Ética</span>
+          <span class="sim-tag">Civil</span>
+          <span class="sim-tag">Constitucional</span>
+          <span class="sim-tag">Penal</span>
+          <span class="sim-tag">Trabalho</span>
+        </div>
+      </div>
+      <div class="sim-banner-cta">
+        <a href="https://fabiowlademir.github.io/simuladosdireito/" target="_blank" rel="noopener" class="btn-sim">
+          Acessar Simulados
+          <span class="btn-sim-sub">Gratuito e ilimitado</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="ornament"/>
+
+<section id="loja" aria-labelledby="loja-h">
+  <div class="container">
+    <div class="loja-header">
+      <div>
+        <div class="sec-label">Loja Oficial</div>
+        <h2 class="sec-title" id="loja-h">Vista a <em>camisa do CAED</em></h2>
+      </div>
+      <a href="/loja.html" class="btn btn-ghost">Ver loja completa</a>
+    </div>
+    <div class="produtos-grid">
+      <div class="produto-card">
+        <div class="produto-img"><svg viewBox="0 0 100 100" fill="none" stroke="#C9A84C" stroke-width="2"><path d="M30 20 L50 30 L70 20 L80 40 L70 50 L70 80 L30 80 L30 50 L20 40 Z"/><text x="50" y="60" text-anchor="middle" font-size="10" fill="#C9A84C" font-family="Montserrat">CAED</text></svg></div>
+        <div class="produto-info">
+          <div class="produto-nome">Camiseta Preta</div>
+          <div class="produto-desc">Direito Unisinos · Algodão premium</div>
+          <div class="produto-footer"><span class="produto-preco">R$ 59,90</span><a href="/loja.html" class="produto-comprar">Ver</a></div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img"><svg viewBox="0 0 100 100" fill="none" stroke="#C9A84C" stroke-width="2"><path d="M30 20 L50 30 L70 20 L80 40 L70 50 L70 80 L30 80 L30 50 L20 40 Z"/><text x="50" y="60" text-anchor="middle" font-size="10" fill="#C9A84C" font-family="Montserrat">CAED</text></svg></div>
+        <div class="produto-info">
+          <div class="produto-nome">Moletom Bordô</div>
+          <div class="produto-desc">Coleção Inverno 2026 · Peça exclusiva</div>
+          <div class="produto-footer"><span class="produto-preco">R$ 139,90</span><a href="/loja.html" class="produto-comprar">Ver</a></div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img"><svg viewBox="0 0 100 100" fill="none" stroke="#C9A84C" stroke-width="2"><rect x="25" y="30" width="50" height="50" rx="4"/><text x="50" y="60" text-anchor="middle" font-size="9" fill="#C9A84C" font-family="Montserrat">CAED</text></svg></div>
+        <div class="produto-info">
+          <div class="produto-nome">Ecobag</div>
+          <div class="produto-desc">Direito Unisinos · Sustentável</div>
+          <div class="produto-footer"><span class="produto-preco">R$ 39,90</span><a href="/loja.html" class="produto-comprar">Ver</a></div>
+        </div>
+      </div>
+      <div class="produto-card">
+        <div class="produto-img"><svg viewBox="0 0 100 100" fill="none" stroke="#C9A84C" stroke-width="2"><circle cx="50" cy="50" r="20"/><text x="50" y="55" text-anchor="middle" font-size="8" fill="#C9A84C" font-family="Montserrat">CAED</text></svg></div>
+        <div class="produto-info">
+          <div class="produto-nome">Carteirinha Estudantil</div>
+          <div class="produto-desc">Meia-entrada garantida · Válida em todo o RS</div>
+          <div class="produto-footer"><span class="produto-preco">R$ 25,00</span><a href="/loja.html" class="produto-comprar">Ver</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="ornament"/>
+
+<section id="contato" aria-labelledby="contato-h">
+  <div class="container">
+    <div class="contato-grid">
+      <div class="contato-info">
+        <div class="sec-label">Fale conosco</div>
+        <h2 class="sec-title" id="contato-h">Vamos <em>conversar</em></h2>
+        <div class="contato-item">
+          <div class="contato-icon"><i class="fab fa-whatsapp"></i></div>
+          <div class="contato-item-txt"><strong>WhatsApp</strong><p>(51) 99731-1502</p></div>
+        </div>
+        <div class="contato-item">
+          <div class="contato-icon"><i class="fas fa-envelope"></i></div>
+          <div class="contato-item-txt"><strong>E-mail</strong><p>contato@caedunisinos.com.br</p></div>
+        </div>
+        <div class="contato-item">
+          <div class="contato-icon"><i class="fas fa-map-pin"></i></div>
+          <div class="contato-item-txt"><strong>Endereço</strong><p>Av. Unisinos, 950 – Cristo Rei, São Leopoldo/RS</p></div>
+        </div>
+        <div class="contato-socials">
+          <a href="https://www.instagram.com/caed_unisinos/" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="https://www.linkedin.com/company/caed-centro-acad%C3%AAmico-de-estudantes-de-direito" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="https://wa.me/5551997311502" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+          <a href="https://linktr.ee/caed" target="_blank" rel="noopener" class="social-btn" aria-label="Linktree"><i class="fas fa-tree"></i></a>
+        </div>
+      </div>
+      <div class="contato-form">
+        <h3 class="form-title">Envie sua mensagem</h3>
+        <form action="#" method="post" onsubmit="event.preventDefault(); alert('Em breve: formulário de contato ativo!');">
+          <div class="form-group"><label for="nome">Nome</label><input type="text" id="nome" name="nome" required></div>
+          <div class="form-group"><label for="email">E-mail</label><input type="email" id="email" name="email" required></div>
+          <div class="form-group"><label for="assunto">Assunto</label><select id="assunto" name="assunto"><option>Dúvida</option><option>Sugestão</option><option>Parceria</option><option>Outro</option></select></div>
+          <div class="form-group"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" required></textarea></div>
+          <button type="submit" class="btn btn-gold" style="width:100%;">Enviar Mensagem</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer" role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <strong>CAED</strong>
+        <span class="footer-sub">Centro Acadêmico · Direito Unisinos</span>
+        <p>Representando os estudantes de Direito da UNISINOS nos campi de São Leopoldo e Porto Alegre, Rio Grande do Sul.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="/index.html">Início</a></li>
+          <li><a href="/noticias.html">Notícias</a></li>
+          <li><a href="/guia-do-estudante.html">🗺️ Guia</a></li>
+          <li><a href="/sitemap.html">📌 Sitemap</a></li>
+          <li><a href="/loja.html">🛍 Loja Oficial</a></li>
+          <li><a href="/patrocinadores.html">⭐ Patrocinadores</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato Rápido</h4>
+        <ul>
+          <li><a href="https://www.instagram.com/caed_unisinos/" target="_blank">📷 @caed_unisinos</a></li>
+          <li><a href="https://www.linkedin.com/company/caed-centro-acad%C3%AAmico-de-estudantes-de-direito" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn CAED</a></li>
+          <li><a href="https://wa.me/5551997311502" target="_blank">💬 (51) 99731-1502</a></li>
+          <li><a href="mailto:contato@caedunisinos.com.br">✉️ contato@caedunisinos.com.br</a></li>
+          <li><a href="https://linktr.ee/caed" target="_blank">🔗 linktr.ee/caed</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-dev-strip">
+      <span class="footer-dev-label">⚡ Design &amp; Desenvolvimento</span>
+      <div class="footer-dev-links">
+        <a href="https://f2ti.blogspot.com/" target="_blank" rel="noopener">💼 F2TI · Serviços Profissionais</a>
+        <span class="footer-dev-sep">·</span>
+        <a href="https://f2suporte.blogspot.com/" target="_blank" rel="noopener">💻 Fábio Wlademir</a>
+        <span class="footer-dev-sep">·</span>
+        <a href="https://www.linkedin.com/in/fabiowlademir/" target="_blank" rel="noopener">🔗 LinkedIn</a>
+        <span class="footer-dev-sep">·</span>
+        <a href="https://www.instagram.com/fabiowlademirrs/" target="_blank" rel="noopener">📷 Instagram</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CAED – Direito UNISINOS · Todos os direitos reservados</span>
+      <span style="display:flex;gap:1rem;flex-wrap:wrap;align-items:center;">
+        <a href="/sobre.html">Sobre</a>
+        <a href="/politica-de-privacidade.html">Privacidade</a>
+        <a href="/termos-de-uso.html">Termos de Uso</a>
+        <a href="https://www.instagram.com/caed_unisinos/" target="_blank">@caed_unisinos</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/5551997311502?text=Olá!%20Vim%20pelo%20site%20do%20CAED" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Fale com o CAED no WhatsApp"><i class="fab fa-whatsapp"></i></a>
+
+<button id="accessibility-toggle" aria-label="Abrir ferramentas de acessibilidade">♿</button>
+<div id="accessibility-toolbar" role="dialog" aria-label="Ferramentas de acessibilidade">
+  <div style="display:flex;flex-wrap:wrap;gap:8px;justify-content:center;">
+    <button data-acao="contraste">🔲 Contraste</button>
+    <button data-acao="modo">🌙 Escuro</button>
+    <button data-acao="fonte" data-nivel="1">A-</button>
+    <button data-acao="fonte" data-nivel="0">A</button>
+    <button data-acao="fonte" data-nivel="2">A+</button>
+    <button data-acao="fonte" data-nivel="3">A++</button>
+    <button data-acao="dislexia">📖 Dislexia</button>
+    <button data-acao="animacoes">🎬 Reduzir</button>
+  </div>
+  <div style="text-align:center;font-size:0.65rem;color:#94a3b8;border-top:1px solid rgba(255,255,255,0.1);padding-top:8px;">Preferências salvas automaticamente</div>
+</div>
+
+<div id="action-buttons">
+  <button id="voice-btn"><i class="fas fa-microphone"></i> Ativar Comandos de Voz</button>
+  <button id="audio-reader-btn" onclick="readPageAloud()"><i class="fas fa-volume-up"></i> Ouvir Página</button>
+  <button id="audio-stop-btn" onclick="stopReading()"><i class="fas fa-stop"></i> Parar</button>
+  <span id="voice-status"></span>
+</div>
+
+<div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
+<script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+<script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
+
+<div id="cookie-consent-banner" style="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);width:90%;max-width:900px;background:rgba(11,37,30,0.95);backdrop-filter:blur(10px);padding:18px 25px;border-radius:12px;box-shadow:0 8px 40px rgba(0,0,0,0.6);border:1px solid #c5a880;z-index:9999;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:15px;font-family:'Inter',sans-serif;">
+  <div style="flex:1 1 100%;text-align:center;color:#e2e8f0;font-size:0.9rem;line-height:1.5;">
+    <i class="fas fa-shield-alt" style="color:#c5a880;margin-right:8px;"></i>
+    <span style="font-weight:300;">Utilizamos cookies essenciais e, com seu consentimento, cookies de análise para melhorar sua experiência. <a href="/politica-de-privacidade.html" style="color:#c5a880;text-decoration:underline;">Política de Privacidade</a></span>
+  </div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;justify-content:center;">
+    <button onclick="rejectCookies()" style="background:transparent;color:#cbd5e1;border:1px solid #64748b;padding:8px 20px;border-radius:6px;font-weight:600;font-size:0.85rem;cursor:pointer;">Recusar</button>
+    <button onclick="acceptCookies()" style="background:#c5a880;color:#0b251e;border:none;padding:8px 28px;border-radius:6px;font-weight:700;font-size:0.85rem;cursor:pointer;">Aceitar</button>
+  </div>
+</div>
+
+<script>
+// ===== ABAS EXPLORE O CAED =====
+document.addEventListener('DOMContentLoaded', function() {
+  const tabs = document.querySelectorAll('.explore-tab');
+  const panels = document.querySelectorAll('.explore-panel');
+  tabs.forEach(tab => {
+    tab.addEventListener('click', function() {
+      tabs.forEach(t => { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+      panels.forEach(p => p.classList.remove('active'));
+      this.classList.add('active');
+      this.setAttribute('aria-selected', 'true');
+      const panel = document.getElementById('panel-' + this.dataset.target);
+      if (panel) panel.classList.add('active');
+    });
+  });
+});
+
+// ===== LGPD =====
+function setCookieConsent(choice) {
+  localStorage.setItem('cookieConsent', choice);
+  const banner = document.getElementById('cookie-consent-banner');
+  if (banner) { banner.style.opacity = '0'; setTimeout(() => banner.style.display = 'none', 500); }
+}
+function acceptCookies() { setCookieConsent('accepted'); }
+function rejectCookies() { setCookieConsent('rejected'); }
+document.addEventListener('DOMContentLoaded', function() {
+  const c = localStorage.getItem('cookieConsent');
+  if (c) { const b = document.getElementById('cookie-consent-banner'); if (b) b.style.display = 'none'; }
+});
+
+// ===== NAV =====
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('scrolled', window.scrollY > 40));
+const tog = document.getElementById('navToggle'), mob = document.getElementById('navMobile');
+tog.addEventListener('click', () => mob.classList.toggle('open'));
+mob.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mob.classList.remove('open')));
+const caedTog = document.getElementById('caedMobileToggle'), caedSub = document.getElementById('caedMobileSub');
+caedTog.addEventListener('click', () => { caedTog.classList.toggle('open'); caedSub.classList.toggle('open'); });
+
+// ===== TTS =====
+let currentUtterance = null, isReading = false;
+function readPageAloud() {
+  if (isReading) { stopReading(); setTimeout(readPageAloud, 300); return; }
+  const main = document.querySelector('main') || document.body;
+  const clone = main.cloneNode(true);
+  ['nav','footer','#cookie-consent-banner','#accessibility-toolbar','#action-buttons','#caed-search-bar'].forEach(s => clone.querySelectorAll(s).forEach(el => el.remove()));
+  let text = clone.textContent.replace(/\s+/g, ' ').trim();
+  if (!text || text.length < 10) { alert('Não há conteúdo suficiente.'); return; }
+  currentUtterance = new SpeechSynthesisUtterance(text);
+  currentUtterance.lang = 'pt-BR';
+  currentUtterance.rate = 0.9;
+  const voices = window.speechSynthesis.getVoices();
+  const pt = voices.find(v => v.lang === 'pt-BR');
+  if (pt) currentUtterance.voice = pt;
+  currentUtterance.onstart = () => { isReading = true; document.getElementById('audio-reader-btn').innerHTML = '<i class="fas fa-pause"></i> Pausar'; document.getElementById('audio-stop-btn').style.display = 'flex'; };
+  currentUtterance.onend = currentUtterance.onerror = () => { isReading = false; document.getElementById('audio-reader-btn').innerHTML = '<i class="fas fa-volume-up"></i> Ouvir Página'; document.getElementById('audio-stop-btn').style.display = 'none'; };
+  window.speechSynthesis.speak(currentUtterance);
+}
+function stopReading() { if (window.speechSynthesis) window.speechSynthesis.cancel(); isReading = false; document.getElementById('audio-reader-btn').innerHTML = '<i class="fas fa-volume-up"></i> Ouvir Página'; document.getElementById('audio-stop-btn').style.display = 'none'; }
+if (window.speechSynthesis) { window.speechSynthesis.getVoices(); window.speechSynthesis.onvoiceschanged = () => window.speechSynthesis.getVoices(); }
+</script>
+
+<!-- ===== SCRIPT GLOBAL: ACESSIBILIDADE, BUSCA E LGPD ===== -->
+<script src="/acessibilidade.js"></script>
+
+<!-- ===== CONTADOR GLOBAL DE VISITAS ===== -->
+<script src="/js/contador-loader.js"></script>
+
+<!-- ===== CHATBOT ===== -->
+<div id="caed-chat-widget">
+  <button id="caed-chat-button" onclick="toggleChat()" aria-label="Abrir assistente virtual">⚖️ Assistente CAED</button>
+  <div id="caed-chat-box">
+    <div class="chat-header"><span class="chat-header-title">⚖️ Assistente Virtual CAED <span class="chat-header-status"><span class="status-dot"></span> Online</span></span><button onclick="toggleChat()" aria-label="Fechar chat">✖</button></div>
+    <div class="chat-messages" id="caed-chat-messages"><div class="message bot">Olá! Sou o Assistente Virtual do CAED. 🤖<br>Como posso ajudar você hoje?</div></div>
+    <div class="chat-input-area"><input type="text" id="caed-user-input" placeholder="Digite sua pergunta..." onkeypress="handleKeyPress(event)"><button onclick="sendMessage()" aria-label="Enviar">➤</button></div>
+  </div>
+</div>
+<script src="/js/chatbot-widget.js"></script>
+
+</body>
+</html>
