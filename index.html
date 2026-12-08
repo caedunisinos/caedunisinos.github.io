@@ -718,15 +718,31 @@ body.animacoes-reduzidas *{animation-duration:0.01ms !important;transition-durat
           <a href="https://linktr.ee/caed" target="_blank" rel="noopener" class="social-btn" aria-label="Linktree"><i class="fas fa-tree"></i></a>
         </div>
       </div>
-      <div class="contato-form">
-        <h3 class="form-title">Envie sua mensagem</h3>
-        <form action="#" method="post" onsubmit="event.preventDefault(); alert('Em breve: formulário de contato ativo!');">
-          <div class="form-group"><label for="nome">Nome</label><input type="text" id="nome" name="nome" required></div>
-          <div class="form-group"><label for="email">E-mail</label><input type="email" id="email" name="email" required></div>
-          <div class="form-group"><label for="assunto">Assunto</label><select id="assunto" name="assunto"><option>Dúvida</option><option>Sugestão</option><option>Parceria</option><option>Outro</option></select></div>
-          <div class="form-group"><label for="mensagem">Mensagem</label><textarea id="mensagem" name="mensagem" required></textarea></div>
-          <button type="submit" class="btn btn-gold" style="width:100%;">Enviar Mensagem</button>
-        </form>
+      <div class="reveal">
+        <div class="contato-form">
+          <div class="form-title">Mande uma mensagem</div>
+          <div class="form-group"><label for="fn">Seu nome</label><input type="text" id="fn" placeholder="Nome completo" autocomplete="name"/></div>
+          <div class="form-group"><label for="fe">E-mail</label><input type="email" id="fe" placeholder="seu@email.com" autocomplete="email"/></div>
+          <div class="form-group">
+            <label for="fa">Assunto</label>
+            <select id="fa">
+              <option value="">Selecione...</option>
+              <option>Sugestão</option>
+              <option>Dúvida sobre a gestão</option>
+              <option>Interesse em produto</option>
+              <option>Carteirinha Estudantil</option>
+              <option>Parceria / Evento</option>
+              <option>Outros</option>
+            </select>
+          </div>
+          <div class="form-group"><label for="fm">Mensagem</label><textarea id="fm" placeholder="Escreva aqui..."></textarea></div>
+          <button class="btn btn-gold" style="width:100%;" onclick="enviarForm()">Enviar mensagem →</button>
+          <p style="margin-top:1rem;font-size:.82rem;color:rgba(201,168,76,.35);text-align:center;">Prefere resposta rápida? Use o <a href="https://wa.me/5551997311502" target="_blank" rel="noopener" style="color:var(--gold);">WhatsApp</a>.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
       </div>
     </div>
   </div>
