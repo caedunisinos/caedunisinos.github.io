@@ -693,36 +693,33 @@ body.animacoes-reduzidas *{animation-duration:0.01ms !important;transition-durat
 
 <hr class="ornament"/>
 
-<section id="contato" aria-labelledby="contato-h">
+        <section id="contato" aria-labelledby="contato-h">
   <div class="container">
     <div class="contato-grid">
       <div class="contato-info">
-        <div class="sec-label">Fale conosco</div>
-        <h2 class="sec-title" id="contato-h">Vamos <em>conversar</em></h2>
-        <div class="contato-item">
-          <div class="contato-icon"><i class="fab fa-whatsapp"></i></div>
-          <div class="contato-item-txt"><strong>WhatsApp</strong><p>(51) 99731-1502</p></div>
-        </div>
-        <div class="contato-item">
-          <div class="contato-icon"><i class="fas fa-envelope"></i></div>
-          <div class="contato-item-txt"><strong>E-mail</strong><p>contato@caedunisinos.com.br</p></div>
-        </div>
-        <div class="contato-item">
-          <div class="contato-icon"><i class="fas fa-map-pin"></i></div>
-          <div class="contato-item-txt"><strong>Endereço</strong><p>Av. Unisinos, 950 – Cristo Rei, São Leopoldo/RS</p></div>
-        </div>
+        ...
         <div class="contato-socials">
-          <a href="https://www.instagram.com/caed_unisinos/" target="_blank" rel="noopener" class="social-btn" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.linkedin.com/company/caed-centro-acad%C3%AAmico-de-estudantes-de-direito" target="_blank" rel="noopener" class="social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-          <a href="https://wa.me/5551997311502" target="_blank" rel="noopener" class="social-btn" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-          <a href="https://linktr.ee/caed" target="_blank" rel="noopener" class="social-btn" aria-label="Linktree"><i class="fas fa-tree"></i></a>
+          <a href="https://www.instagram.com/caed_unisinos/" ...></a>
+          <a href="https://www.linkedin.com/company/caed-centro-acad%C3%AAmico-de-estudantes-de-direito" ...></a>
+          <a href="https://wa.me/5551997311502" ...></a>
+          <a href="https://linktr.ee/caed" ...></a>
         </div>
       </div>
+      <!-- ===== FORMULÁRIO DE CONTATO ===== -->
       <div class="reveal">
         <div class="contato-form">
           <div class="form-title">Mande uma mensagem</div>
-          <div class="form-group"><label for="fn">Seu nome</label><input type="text" id="fn" placeholder="Nome completo" autocomplete="name"/></div>
-          <div class="form-group"><label for="fe">E-mail</label><input type="email" id="fe" placeholder="seu@email.com" autocomplete="email"/></div>
+
+          <div class="form-group">
+            <label for="fn">Seu nome</label>
+            <input type="text" id="fn" placeholder="Nome completo" autocomplete="name"/>
+          </div>
+
+          <div class="form-group">
+            <label for="fe">E-mail</label>
+            <input type="email" id="fe" placeholder="seu@email.com" autocomplete="email"/>
+          </div>
+
           <div class="form-group">
             <label for="fa">Assunto</label>
             <select id="fa">
@@ -735,19 +732,25 @@ body.animacoes-reduzidas *{animation-duration:0.01ms !important;transition-durat
               <option>Outros</option>
             </select>
           </div>
-          <div class="form-group"><label for="fm">Mensagem</label><textarea id="fm" placeholder="Escreva aqui..."></textarea></div>
-          <button class="btn btn-gold" style="width:100%;" onclick="enviarForm()">Enviar mensagem →</button>
-          <p style="margin-top:1rem;font-size:.82rem;color:rgba(201,168,76,.35);text-align:center;">Prefere resposta rápida? Use o <a href="https://wa.me/5551997311502" target="_blank" rel="noopener" style="color:var(--gold);">WhatsApp</a>.</p>
+
+          <div class="form-group">
+            <label for="fm">Mensagem</label>
+            <textarea id="fm" placeholder="Escreva aqui..."></textarea>
+          </div>
+
+          <button class="btn btn-gold" style="width:100%;" onclick="enviarForm()">
+            Enviar mensagem →
+          </button>
+
+          <p style="margin-top:1rem;font-size:.82rem;color:rgba(201,168,76,.35);text-align:center;">
+            Prefere resposta rápida? Use o
+            <a href="https://wa.me/5551997311502" target="_blank" rel="noopener" style="color:var(--gold);">WhatsApp</a>.
+          </p>
         </div>
       </div>
     </div>
   </div>
 </section>
-      </div>
-    </div>
-  </div>
-</section>
-
 </main>
 
 <footer class="footer" role="contentinfo">
