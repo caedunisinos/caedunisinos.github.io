@@ -347,36 +347,12 @@ const posts = [
     destaque: false,
     futuro: true
   },
-  {
-    titulo: "Retrospectiva CAED 2026: um ano de conquistas e transformações",
-    link: "https://caedunisinos.com.br/noticias/retrospectiva-caed-2026.html",
-    resumo: "Relembre os principais momentos de 2026 no CAED: eventos, conquistas, projetos e tudo que marcou o ano da Gestão A Mudança Precisa Continuar.",
-    data: "07/12/2026",
-    horario: "08:00",
-    categoria: "institucional",
-    categoriaLabel: "🎄 Retrospectiva CAED",
-    imagem: "https://raw.githubusercontent.com/caedunisinos/caedunisinos.github.io/main/noticias/noticias_imagens/retrospectiva-caed-2026.jpg",
-    destaque: false,
-    futuro: true
-  },
 
   // ==========================================================
   //  📅 DEZEMBRO 2026 — PROGRAMADOS
   // ==========================================================
 
   {
-    titulo: "Direitos Humanos: 78 anos da Declaração Universal da ONU",
-    link: "https://caedunisinos.com.br/noticias/direitos-humanos-78-anos-dudh.html",
-    resumo: "Reflexão sobre os 78 anos da Declaração Universal dos Direitos Humanos e sua importância para o Direito contemporâneo.",
-    data: "10/12/2026",
-    horario: "08:00",
-    categoria: "academico",
-    categoriaLabel: "⚖️ Direitos Humanos",
-    imagem: "https://raw.githubusercontent.com/caedunisinos/caedunisinos.github.io/main/noticias/noticias_imagens/direitos-humanos-caed-unisinos.jpg",
-    destaque: false,
-    futuro: true
-  },
-    {
     titulo: "Retrospectiva CAED 2026: um ano de conquistas e transformações",
     link: "https://caedunisinos.com.br/noticias/retrospectiva-caed-2026.html",
     resumo: "Relembre os principais momentos de 2026 no CAED: eventos, conquistas, projetos inovadores e tudo que marcou o ano da Gestão A Mudança Precisa Continuar.",
@@ -399,6 +375,18 @@ const posts = [
     imagem: "https://raw.githubusercontent.com/caedunisinos/caedunisinos.github.io/main/noticias/noticias_imagens/dia-da-justica-caed-unisinos.jpg",
     destaque: true,
     futuro: false
+  },
+  {
+    titulo: "Direitos Humanos: 78 anos da Declaração Universal da ONU",
+    link: "https://caedunisinos.com.br/noticias/direitos-humanos-78-anos-dudh.html",
+    resumo: "Reflexão sobre os 78 anos da Declaração Universal dos Direitos Humanos e sua importância para o Direito contemporâneo.",
+    data: "10/12/2026",
+    horario: "08:00",
+    categoria: "academico",
+    categoriaLabel: "⚖️ Direitos Humanos",
+    imagem: "https://raw.githubusercontent.com/caedunisinos/caedunisinos.github.io/main/noticias/noticias_imagens/direitos-humanos-caed-unisinos.jpg",
+    destaque: false,
+    futuro: true
   },
 
   // ==========================================================
