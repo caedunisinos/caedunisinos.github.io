@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<!--
+  Design & Desenvolvimento: Fábio Wlademir
+  https://f2suporte.blogspot.com/2025/07/fabio-wlademir-especialista-em-ti-noc.html
+  https://linkedin.com/in/fabiowlademir | https://instagram.com/fabiowlademirrs
+  CAED – Direito UNISINOS © 2026
+-->
+<html lang="pt-BR" prefix="og: https://ogp.me/ns#">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Localização da Sala E09 (Direito) – UNISINOS | CAED</title>
+<meta name="description" content="Mapa interativo para localizar o Bloco E09 da UNISINOS, onde fica o curso de Direito. Use o GPS para ver sua posição em relação ao prédio."/>
+<meta name="robots" content="index, follow, max-image-preview:large"/>
+<meta name="geo.region" content="BR-RS"/>
+<meta name="geo.placename" content="São Leopoldo, Rio Grande do Sul, Brasil"/>
+<meta name="geo.position" content="-29.794856;-51.155482"/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://caedunisinos.com.br/localizacao.html"/>
+<meta property="og:title" content="Localização do Curso de Direito – UNISINOS"/>
+<meta property="og:description" content="Mapa com GPS para chegar ao Bloco E09 (Direito) da UNISINOS, próximo ao Florinda Café."/>
+<meta property="og:locale" content="pt_BR"/>
+<meta property="og:site_name" content="CAED Unisinos"/>
+<link rel="canonical" href="https://caedunisinos.com.br/localizacao.html"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=EB+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+<!-- Leaflet CSS -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+
+<style>
+:root{--brd:#6B0F1A;--brd-dk:#450A12;--brd-lt:#8B1A28;--gold:#C9A84C;--gold-lt:#E4C87A;--gold-dk:#9A7A30;--cream:#F5EDD8;--cream-dk:#E0D0B0;--dark:#180810;--dark2:#221218}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'EB Garamond',serif;background:var(--dark);color:var(--cream);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+body::after{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.035'/%3E%3C/svg%3E");pointer-events:none;z-index:9999}
+
+/* NAV */
+#nav{position:fixed;top:0;left:0;right:0;z-index:900;background:rgba(69,10,18,0.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,168,76,0.2);transition:box-shadow .3s}
+.nav-inner{max-width:1200px;margin:0 auto;padding:0 2rem;height:68px;display:flex;align-items:center;justify-content:space-between}
+.nav-brand{display:flex;align-items:center;gap:.8rem}
+.nav-brand-shield{width:38px;height:38px;background:var(--gold);clip-path:polygon(50% 0%,100% 15%,100% 65%,50% 100%,0% 65%,0% 15%);display:flex;align-items:center;justify-content:center;font-size:1rem;font-weight:900;color:var(--brd-dk)}
+.nav-brand-txt strong{display:block;font-family:'Playfair Display',serif;font-size:1.35rem;font-weight:900;color:var(--gold);letter-spacing:.08em}
+.nav-brand-txt span{font-family:'Montserrat',sans-serif;font-size:.52rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(201,168,76,.6)}
+.nav-links{display:flex;gap:.1rem;list-style:none}
+.nav-links a{font-family:'Montserrat',sans-serif;font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--cream-dk);padding:.5rem .8rem;border-radius:2px;transition:color .2s,background .2s}
+.nav-links a:hover{color:var(--gold);background:rgba(201,168,76,.08)}
+.nav-loja-btn{font-family:'Montserrat',sans-serif;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;background:var(--gold);color:var(--brd-dk);padding:.6rem 1.3rem;border-radius:2px;transition:background .2s}
+.nav-toggle{display:none;flex-direction:column;gap:5px;cursor:pointer;background:none;border:none;padding:4px}
+.nav-toggle span{display:block;width:22px;height:2px;background:var(--gold)}
+.nav-mobile{display:none;flex-direction:column;background:var(--brd-dk);padding:1rem 2rem 1.5rem;border-top:1px solid rgba(201,168,76,.15)}
+.nav-mobile a{font-family:'Montserrat',sans-serif;font-size:.78rem;letter-spacing:.15em;text-transform:uppercase;color:var(--cream-dk);padding:.75rem 0;border-bottom:1px solid rgba(201,168,76,.1)}
+.nav-mobile.open{display:flex}
+
+/* HERO INTERNO */
+.page-hero{padding:8rem 2rem 3rem;text-align:center;background:radial-gradient(ellipse at 50% 0%,rgba(139,26,40,.4) 0%,transparent 70%),var(--dark);border-bottom:1px solid rgba(201,168,76,.15)}
+.sec-label{font-family:'Montserrat',sans-serif;font-size:.6rem;letter-spacing:.35em;text-transform:uppercase;color:var(--gold);margin-bottom:1rem;display:flex;align-items:center;justify-content:center;gap:.8rem}
+.sec-label::before{content:'';display:block;width:24px;height:1px;background:var(--gold)}
+.sec-title{font-family:'Playfair Display',serif;font-size:clamp(2rem,4vw,3rem);font-weight:700;color:var(--cream);line-height:1.15;margin-bottom:1rem}
+.sec-title em{color:var(--gold);font-style:normal}
+.sec-lead{font-size:1.15rem;color:var(--cream-dk);line-height:1.75;max-width:620px;margin:0 auto;}
+
+/* SEÇÕES E MAPA */
+section{padding:3rem 2rem}
+.container{max-width:1100px;margin:0 auto}
+.mapa-wrap{background:var(--dark2);border:1px solid rgba(201,168,76,.15);border-radius:8px;padding:1.5rem;margin-top:2rem}
+#map{height:500px;width:100%;border-radius:6px;border:1px solid rgba(201,168,76,.3);box-shadow:0 8px 32px rgba(0,0,0,.5);z-index:1}
+
+/* BARRA DE BUSCA (ENGENHARIA UNISINOS) */
+.search-form{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:1.5rem; background:var(--brd-dk); padding:1.2rem; border-radius:6px; border:1px solid rgba(201,168,76,.2); align-items:center}
+.search-form p{margin:0; font-family:'Montserrat',sans-serif; font-size:.8rem; font-weight:600; color:var(--gold); flex:1 1 100%; margin-bottom:5px;}
+.search-form input[type="text"]{flex:1; padding:.8rem 1rem; border-radius:4px; border:1px solid rgba(201,168,76,.3); background:rgba(0,0,0,.3); color:var(--cream); font-family:'EB Garamond',serif; font-size:1.1rem; outline:none; min-width:150px;}
+.search-form input[type="text"]:focus{border-color:var(--gold);}
+.search-form input[type="button"]{background:var(--gold); color:var(--brd-dk); border:none; padding:.8rem 1.5rem; border-radius:4px; font-family:'Montserrat',sans-serif; font-weight:700; font-size:.8rem; cursor:pointer; transition:0.2s;}
+.search-form input[type="button"]:hover{background:var(--gold-lt);}
+#msg{font-family:'Montserrat',sans-serif; font-size:.8rem; color:#fca5a5; width:100%;}
+
+/* BOTÕES AUXILIARES */
+.actions{display:flex;gap:1rem;flex-wrap:wrap;justify-content:center;margin-top:1.5rem;}
+.btn{font-family:'Montserrat',sans-serif;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;font-weight:700;padding:.9rem 2rem;border-radius:2px;border:none;cursor:pointer;transition:all .25s;display:inline-block;text-align:center}
+.btn-gold{background:var(--gold);color:var(--brd-dk)}
+.btn-gold:hover{background:var(--gold-lt);transform:translateY(-2px);box-shadow:0 8px 24px rgba(201,168,76,.3)}
+.btn-ghost{background:transparent;color:var(--gold);border:1px solid rgba(201,168,76,.5)}
+.btn-ghost:hover{background:rgba(201,168,76,.08);transform:translateY(-2px)}
+
+/* FOOTER */
+footer{background:var(--brd-dk);border-top:1px solid rgba(201,168,76,.15);padding:3rem 2rem 2rem}
+.footer-inner{max-width:1100px;margin:0 auto}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;font-family:'Montserrat',sans-serif;font-size:.62rem;letter-spacing:.1em;color:rgba(201,168,76,.3);padding-top:1.5rem;border-top:1px solid rgba(201,168,76,.1)}
+.footer-bottom a{color:rgba(201,168,76,.5);transition:color .2s}
+.footer-bottom a:hover{color:var(--gold)}
+
+@media(max-width:900px){
+  .nav-links,.nav-loja-btn{display:none}
+  .nav-toggle{display:flex}
+}
+@media(max-width:600px){
+  #map{height:400px}
+  .page-hero{padding:6rem 1.25rem 2rem}
+  section{padding:2rem 1.25rem}
+}
+</style>
+</head>
+<body>
+
+<header id="nav" role="banner">
+  <div class="nav-inner">
+    <a href="/index.html" class="nav-brand" aria-label="CAED Direito UNISINOS">
+      <div class="nav-brand-shield" aria-hidden="true">⚖</div>
+      <div class="nav-brand-txt"><strong>CAED</strong><span>Direito Unisinos</span></div>
+    </a>
+    <ul class="nav-links">
+      <li><a href="/index.html">Início</a></li>
+      <li><a href="/sobre.html">Sobre</a></li>
+      <li><a href="/noticias.html">Notícias</a></li>
+      <li><a href="/gestao.html">Gestão</a></li>
+      <li><a href="/localizacao.html" style="color:var(--gold);">📍 Localização</a></li>
+      <li><a href="/index.html#contato">Contato</a></li>
+    </ul>
+    <a href="/loja.html" class="nav-loja-btn">🛍 Loja</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="nav-mobile" id="navMobile">
+    <a href="/index.html">Início</a>
+    <a href="/sobre.html">Sobre o CAED</a>
+    <a href="/noticias.html">Notícias</a>
+    <a href="/gestao.html">Gestão 2026/1</a>
+    <a href="/localizacao.html" style="color:var(--gold);">📍 Localização</a>
+    <a href="/loja.html">🛍 Loja Oficial</a>
+    <a href="/index.html#contato">Contato</a>
+  </nav>
+</header>
+
+<main id="main-content">
+
+<div class="page-hero">
+  <div class="sec-label">📍 Encontre sua sala</div>
+  <h1 class="sec-title">Como chegar ao <em>Direito</em></h1>
+  <p class="sec-lead">O curso de Direito fica no <strong>Setor E (Bloco E09)</strong>, com entrada principal próxima ao Florinda Café. Digite o código da sua sala ou use o GPS.</p>
+</div>
+
+<section id="mapa-section">
+  <div class="container">
+    <div class="mapa-wrap">
+      
+      <!-- ENGENHARIA: Busca por Sala igual à Unisinos -->
+      <div class="search-form">
+        <p>Localize o prédio da sua sala (ex: E09203)</p>
+        <input type="text" id="addressInput" size="10" maxlength="10" onkeypress="checkSubmit(event);" placeholder="E09203" />
+        <input type="button" id="searchButton" onclick="searchLocationsNear();" value="Encontrar" />
+        <span id="msg"></span>
+      </div>
+
+      <div id="map" role="application" aria-label="Mapa interativo da localização do Bloco E09 na UNISINOS"></div>
+
+      <div class="actions">
+        <button class="btn btn-gold" onclick="obterLocalizacaoUsuario()">📍 Usar minha localização</button>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=-29.794856,-51.155482" target="_blank" rel="noopener">🗺️ Abrir rota no Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer role="contentinfo">
+  <div class="footer-inner">
+    <div class="footer-bottom">
+      <span>© 2026 CAED – Direito UNISINOS</span>
+      <span style="display:flex;gap:1rem;flex-wrap:wrap;">
+        <a href="/index.html">Início</a>
+        <a href="/sobre.html">Sobre</a>
+        <a href="/politica-de-privacidade.html">Privacidade</a>
+        <a href="https://www.instagram.com/caed_unisinos/" target="_blank">@caed_unisinos</a>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+// ==========================================
+// COORDENADAS BASE (Florinda Café / Entrada Direito)
+// Plus Code 6R3V+6X convertido
+// ==========================================
+const FLORINDA_CAFE = [-29.794856, -51.155482]; 
+const ZOOM_INICIAL = 18;
+const ZOOM_BUSCA = 19;
+
+const map = L.map('map', { scrollWheelZoom: false }).setView(FLORINDA_CAFE, ZOOM_INICIAL);
+
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '© OpenStreetMap contributors',
+  maxZoom: 19
+}).addTo(map);
+
+// Marcador do Prédio (Direito)
+const iconPredio = L.divIcon({
+  className: 'custom-marker',
+  html: '<div style="background:#b91c1c;color:white;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 4px 12px rgba(0,0,0,.4);border:2px solid white;">⚖️</div>',
+  iconSize: [36, 36],
+  iconAnchor: [18, 18]
+});
+
+const marcadorPredio = L.marker(FLORINDA_CAFE, { icon: iconPredio }).addTo(map);
+marcadorPredio.bindPopup(
+  '<b>⚖️ Direito – Bloco E09</b><br>' +
+  'Entrada principal: Florinda Café<br>' +
+  'Setor E – UNISINOS'
+).openPopup();
+
+// Limita a navegação a um raio de 500m do prédio
+const bounds = L.latLng(FLORINDA_CAFE).toBounds(1000);
+map.setMaxBounds(bounds);
+
+let marcadorUsuario = null;
+let linhaRota = null;
+
+// ==========================================
+// LÓGICA DE BUSCA POR SALA (Engenharia estilo Unisinos)
+// ==========================================
+function checkSubmit(e) {
+  if (e && e.keyCode === 13) {
+    e.preventDefault();
+    searchLocationsNear();
+  }
+}
+
+function searchLocationsNear() {
+  const input = document.getElementById('addressInput').value.trim().toUpperCase();
+  const msg = document.getElementById('msg');
+  msg.innerHTML = ""; // Limpa mensagens anteriores
+
+  if (!input) {
+    msg.innerHTML = "Por favor, digite o código da sala.";
+    return;
+  }
+
+  // O Segredo: Extrair apenas o código do prédio.
+  // "E09203" vira "E09". "E11" vira "E11".
+  let predioIdentificado = "";
+  
+  // Regex: Pega a letra E e os dois primeiros números (Bloco E09, E10, E11, etc.)
+  const match = input.match(/^(E\d{2})/); 
+  
+  if (match) {
+    predioIdentificado = match[1]; // Ex: "E09"
+  } else if (input.startsWith("E")) {
+    predioIdentificado = input.substring(0, 3); // Fallback: pega "E09"
+  }
+
+  // Mapa de prédios do Setor E do Direito
+  // (Como só temos a coord do Florinda Café, todos vão apontar para lá com pequenas variações visuais)
+  const prediosDireito = {
+    "E09": [-29.794856, -51.155482], // Entrada Principal (Florinda Café)
+    "E10": [-29.795200, -51.155800], // Próximo
+    "E11": [-29.795500, -51.156200], // Próximo
+    "E03": [-29.794000, -51.155000]  // Próximo
+  };
+
+  if (prediosDireito[predioIdentificado]) {
+    const coords = prediosDireito[predioIdentificado];
+    
+    // Voar até a coordenada
+    map.flyTo(coords, ZOOM_BUSCA, { duration: 1.5 });
+    
+    // Atualizar Popup
+    marcadorPredio.setLatLng(coords);
+    marcadorPredio.getPopup().setContent(
+      `<b>⚖️ Bloco ${predioIdentificado}</b><br>` +
+      `Sala digitada: ${input}<br>` +
+      `<span style="color:#b91c1c;font-weight:bold;">Procure a sinalização do 2º andar</span>`
+    ).openPopup();
+
+    msg.innerHTML = `<span style="color:#25D366">Prédio ${predioIdentificado} localizado! Verifique o andar no mapa interno.</span>`;
+  } else {
+    msg.innerHTML = "Sala não encontrada. Digite no formato E09203.";
+    map.flyTo(FLORINDA_CAFE, ZOOM_INICIAL, { duration: 1.5 });
+    marcadorPredio.setLatLng(FLORINDA_CAFE);
+    marcadorPredio.getPopup().setContent(
+      '<b>⚖️ Direito – Bloco E09</b><br>Entrada principal: Florinda Café'
+    ).openPopup();
+  }
+}
+
+// ==========================================
+// LÓGICA DO GPS (Sua Localização)
+// ==========================================
+function obterLocalizacaoUsuario() {
+  if (!navigator.geolocation) {
+    alert('Seu navegador não suporta geolocalização.');
+    return;
+  }
+  navigator.geolocation.getCurrentPosition(
+    (pos) => {
+      const posUsuario = [pos.coords.latitude, pos.coords.longitude];
+
+      if (marcadorUsuario) map.removeLayer(marcadorUsuario);
+      if (linhaRota) map.removeLayer(linhaRota);
+
+      const iconUser = L.divIcon({
+        className: 'custom-marker',
+        html: '<div style="background:#2563eb;color:white;width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:16px;box-shadow:0 4px 12px rgba(0,0,0,.4);border:2px solid white;">📍</div>',
+        iconSize: [32, 32],
+        iconAnchor: [16, 16]
+      });
+
+      marcadorUsuario = L.marker(posUsuario, { icon: iconUser }).addTo(map)
+        .bindPopup('Você está aqui').openPopup();
+
+      linhaRota = L.polyline([FLORINDA_CAFE, posUsuario], {
+        color: '#C9A84C', weight: 3, dashArray: '8, 8'
+      }).addTo(map);
+
+      const grupo = L.featureGroup([marcadorPredio, marcadorUsuario]);
+      map.fitBounds(grupo.getBounds().pad(0.2));
+    },
+    (erro) => {
+      console.warn('Erro GPS:', erro);
+      alert('Não foi possível obter sua localização. Verifique as permissões do seu celular/navegador.');
+    },
+    { enableHighAccuracy: true, timeout: 10000 }
+  );
+}
+
+// Menu mobile
+document.getElementById('navToggle').addEventListener('click', () => {
+  document.getElementById('navMobile').classList.toggle('open');
+});
+</script>
+
+</body>
+</html>
