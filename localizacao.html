@@ -9,16 +9,16 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Localização da Sala E09 (Direito) – UNISINOS | CAED</title>
-<meta name="description" content="Mapa interativo para localizar o Bloco E09 da UNISINOS, onde fica o curso de Direito. Use o GPS para ver sua posição em relação ao prédio."/>
+<title>Localização do CAED e do Curso de Direito – UNISINOS | São Leopoldo</title>
+<meta name="description" content="Mapa interativo para localizar o CAED (Centro Acadêmico de Direito) no Setor E, Prédio E05 da UNISINOS, Campus São Leopoldo. Use o GPS para ver sua posição."/>
 <meta name="robots" content="index, follow, max-image-preview:large"/>
 <meta name="geo.region" content="BR-RS"/>
 <meta name="geo.placename" content="São Leopoldo, Rio Grande do Sul, Brasil"/>
-<meta name="geo.position" content="-29.794856;-51.155482"/>
+<meta name="geo.position" content="-29.7970182;-51.1552664"/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://caedunisinos.com.br/localizacao.html"/>
-<meta property="og:title" content="Localização do Curso de Direito – UNISINOS"/>
-<meta property="og:description" content="Mapa com GPS para chegar ao Bloco E09 (Direito) da UNISINOS, próximo ao Florinda Café."/>
+<meta property="og:title" content="Localização do CAED – UNISINOS"/>
+<meta property="og:description" content="Mapa com GPS para chegar ao Setor E (Prédio E05) da UNISINOS, onde fica o CAED."/>
 <meta property="og:locale" content="pt_BR"/>
 <meta property="og:site_name" content="CAED Unisinos"/>
 <link rel="canonical" href="https://caedunisinos.com.br/localizacao.html"/>
@@ -67,7 +67,7 @@ section{padding:3rem 2rem}
 .mapa-wrap{background:var(--dark2);border:1px solid rgba(201,168,76,.15);border-radius:8px;padding:1.5rem;margin-top:2rem}
 #map{height:500px;width:100%;border-radius:6px;border:1px solid rgba(201,168,76,.3);box-shadow:0 8px 32px rgba(0,0,0,.5);z-index:1}
 
-/* BARRA DE BUSCA (ENGENHARIA UNISINOS) */
+/* BARRA DE BUSCA */
 .search-form{display:flex; flex-wrap:wrap; gap:10px; margin-bottom:1.5rem; background:var(--brd-dk); padding:1.2rem; border-radius:6px; border:1px solid rgba(201,168,76,.2); align-items:center}
 .search-form p{margin:0; font-family:'Montserrat',sans-serif; font-size:.8rem; font-weight:600; color:var(--gold); flex:1 1 100%; margin-bottom:5px;}
 .search-form input[type="text"]{flex:1; padding:.8rem 1rem; border-radius:4px; border:1px solid rgba(201,168,76,.3); background:rgba(0,0,0,.3); color:var(--cream); font-family:'EB Garamond',serif; font-size:1.1rem; outline:none; min-width:150px;}
@@ -135,28 +135,28 @@ footer{background:var(--brd-dk);border-top:1px solid rgba(201,168,76,.15);paddin
 <main id="main-content">
 
 <div class="page-hero">
-  <div class="sec-label">📍 Encontre sua sala</div>
+  <div class="sec-label">📍 Encontre o CAED</div>
   <h1 class="sec-title">Como chegar ao <em>Direito</em></h1>
-  <p class="sec-lead">O curso de Direito fica no <strong>Setor E (Bloco E09)</strong>, com entrada principal próxima ao Florinda Café. Digite o código da sua sala ou use o GPS.</p>
+  <p class="sec-lead">O CAED fica no <strong>Setor E, Prédio E05 (Sala 205)</strong>. Digite o código da sala ou use o GPS para se localizar no campus.</p>
 </div>
 
 <section id="mapa-section">
   <div class="container">
     <div class="mapa-wrap">
       
-      <!-- ENGENHARIA: Busca por Sala igual à Unisinos -->
+      <!-- Busca por Sala -->
       <div class="search-form">
-        <p>Localize o prédio da sua sala (ex: E09203)</p>
-        <input type="text" id="addressInput" size="10" maxlength="10" onkeypress="checkSubmit(event);" placeholder="E09203" />
+        <p>Localize o prédio da sua sala (ex: E05205)</p>
+        <input type="text" id="addressInput" size="10" maxlength="10" onkeypress="checkSubmit(event);" placeholder="E05205" />
         <input type="button" id="searchButton" onclick="searchLocationsNear();" value="Encontrar" />
         <span id="msg"></span>
       </div>
 
-      <div id="map" role="application" aria-label="Mapa interativo da localização do Bloco E09 na UNISINOS"></div>
+      <div id="map" role="application" aria-label="Mapa interativo da localização do Setor E (Prédio E05) na UNISINOS"></div>
 
       <div class="actions">
         <button class="btn btn-gold" onclick="obterLocalizacaoUsuario()">📍 Usar minha localização</button>
-        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=-29.794856,-51.155482" target="_blank" rel="noopener">🗺️ Abrir rota no Google Maps</a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/dir/?api=1&destination=-29.7970182,-51.1552664" target="_blank" rel="noopener">🗺️ Abrir rota no Google Maps</a>
       </div>
     </div>
   </div>
@@ -182,21 +182,21 @@ footer{background:var(--brd-dk);border-top:1px solid rgba(201,168,76,.15);paddin
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
 // ==========================================
-// COORDENADAS BASE (Florinda Café / Entrada Direito)
-// Plus Code 6R3V+6X convertido
+// COORDENADAS OFICIAIS (Prédio E07 / Setor E)
+// Fonte: Dados fornecidos pelo CAED
 // ==========================================
-const FLORINDA_CAFE = [-29.794856, -51.155482]; 
+const SETOR_E = [-29.7970182, -51.1552664]; 
 const ZOOM_INICIAL = 18;
 const ZOOM_BUSCA = 19;
 
-const map = L.map('map', { scrollWheelZoom: false }).setView(FLORINDA_CAFE, ZOOM_INICIAL);
+const map = L.map('map', { scrollWheelZoom: false }).setView(SETOR_E, ZOOM_INICIAL);
 
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '© OpenStreetMap contributors',
   maxZoom: 19
 }).addTo(map);
 
-// Marcador do Prédio (Direito)
+// Marcador do Prédio (CAED / Direito)
 const iconPredio = L.divIcon({
   className: 'custom-marker',
   html: '<div style="background:#b91c1c;color:white;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 4px 12px rgba(0,0,0,.4);border:2px solid white;">⚖️</div>',
@@ -204,22 +204,22 @@ const iconPredio = L.divIcon({
   iconAnchor: [18, 18]
 });
 
-const marcadorPredio = L.marker(FLORINDA_CAFE, { icon: iconPredio }).addTo(map);
+const marcadorPredio = L.marker(SETOR_E, { icon: iconPredio }).addTo(map);
 marcadorPredio.bindPopup(
-  '<b>⚖️ Direito – Bloco E09</b><br>' +
-  'Entrada principal: Florinda Café<br>' +
-  'Setor E – UNISINOS'
+  '<b>⚖️ CAED – Setor E</b><br>' +
+  'Prédio E05, Sala 205<br>' +
+  'UNISINOS – São Leopoldo'
 ).openPopup();
 
-// Limita a navegação a um raio de 500m do prédio
-const bounds = L.latLng(FLORINDA_CAFE).toBounds(1000);
+// Limita a navegação a um raio de 500m
+const bounds = L.latLng(SETOR_E).toBounds(1000);
 map.setMaxBounds(bounds);
 
 let marcadorUsuario = null;
 let linhaRota = null;
 
 // ==========================================
-// LÓGICA DE BUSCA POR SALA (Engenharia estilo Unisinos)
+// LÓGICA DE BUSCA POR SALA
 // ==========================================
 function checkSubmit(e) {
   if (e && e.keyCode === 13) {
@@ -231,62 +231,56 @@ function checkSubmit(e) {
 function searchLocationsNear() {
   const input = document.getElementById('addressInput').value.trim().toUpperCase();
   const msg = document.getElementById('msg');
-  msg.innerHTML = ""; // Limpa mensagens anteriores
+  msg.innerHTML = "";
 
   if (!input) {
     msg.innerHTML = "Por favor, digite o código da sala.";
     return;
   }
 
-  // O Segredo: Extrair apenas o código do prédio.
-  // "E09203" vira "E09". "E11" vira "E11".
+  // Extrai o código do prédio (ex: "E05205" vira "E05")
   let predioIdentificado = "";
-  
-  // Regex: Pega a letra E e os dois primeiros números (Bloco E09, E10, E11, etc.)
   const match = input.match(/^(E\d{2})/); 
   
   if (match) {
-    predioIdentificado = match[1]; // Ex: "E09"
+    predioIdentificado = match[1]; 
   } else if (input.startsWith("E")) {
-    predioIdentificado = input.substring(0, 3); // Fallback: pega "E09"
+    predioIdentificado = input.substring(0, 3); 
   }
 
-  // Mapa de prédios do Setor E do Direito
-  // (Como só temos a coord do Florinda Café, todos vão apontar para lá com pequenas variações visuais)
+  // Mapa de prédios do Setor E
   const prediosDireito = {
-    "E09": [-29.794856, -51.155482], // Entrada Principal (Florinda Café)
-    "E10": [-29.795200, -51.155800], // Próximo
-    "E11": [-29.795500, -51.156200], // Próximo
-    "E03": [-29.794000, -51.155000]  // Próximo
+    "E05": [-29.7970182, -51.1552664], // CAED (Coordenada Oficial)
+    "E07": [-29.7970182, -51.1552664], // Florinda's Café (Mesma coordenada base)
+    "E02": [-29.7950118, -51.1536966], // Prédio da Saúde (Ref. Geral)
+    "E09": [-29.7970182, -51.1552664], // Ajuste se necessário
   };
 
   if (prediosDireito[predioIdentificado]) {
     const coords = prediosDireito[predioIdentificado];
     
-    // Voar até a coordenada
     map.flyTo(coords, ZOOM_BUSCA, { duration: 1.5 });
     
-    // Atualizar Popup
     marcadorPredio.setLatLng(coords);
     marcadorPredio.getPopup().setContent(
       `<b>⚖️ Bloco ${predioIdentificado}</b><br>` +
       `Sala digitada: ${input}<br>` +
-      `<span style="color:#b91c1c;font-weight:bold;">Procure a sinalização do 2º andar</span>`
+      `<span style="color:#b91c1c;font-weight:bold;">Verifique o andar na sinalização interna</span>`
     ).openPopup();
 
-    msg.innerHTML = `<span style="color:#25D366">Prédio ${predioIdentificado} localizado! Verifique o andar no mapa interno.</span>`;
+    msg.innerHTML = `<span style="color:#25D366">Prédio ${predioIdentificado} localizado!</span>`;
   } else {
-    msg.innerHTML = "Sala não encontrada. Digite no formato E09203.";
-    map.flyTo(FLORINDA_CAFE, ZOOM_INICIAL, { duration: 1.5 });
-    marcadorPredio.setLatLng(FLORINDA_CAFE);
+    msg.innerHTML = "Sala não encontrada. Digite no formato E05205.";
+    map.flyTo(SETOR_E, ZOOM_INICIAL, { duration: 1.5 });
+    marcadorPredio.setLatLng(SETOR_E);
     marcadorPredio.getPopup().setContent(
-      '<b>⚖️ Direito – Bloco E09</b><br>Entrada principal: Florinda Café'
+      '<b>⚖️ CAED – Setor E</b><br>Prédio E05, Sala 205'
     ).openPopup();
   }
 }
 
 // ==========================================
-// LÓGICA DO GPS (Sua Localização)
+// LÓGICA DO GPS
 // ==========================================
 function obterLocalizacaoUsuario() {
   if (!navigator.geolocation) {
@@ -310,7 +304,7 @@ function obterLocalizacaoUsuario() {
       marcadorUsuario = L.marker(posUsuario, { icon: iconUser }).addTo(map)
         .bindPopup('Você está aqui').openPopup();
 
-      linhaRota = L.polyline([FLORINDA_CAFE, posUsuario], {
+      linhaRota = L.polyline([SETOR_E, posUsuario], {
         color: '#C9A84C', weight: 3, dashArray: '8, 8'
       }).addTo(map);
 
@@ -331,7 +325,5 @@ document.getElementById('navToggle').addEventListener('click', () => {
 });
 </script>
 
-<!-- ===== CONTADOR GLOBAL DE VISITAS ===== -->
-<script src="/js/contador-loader.js"></script>
 </body>
 </html>
