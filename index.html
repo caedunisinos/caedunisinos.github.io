@@ -382,6 +382,56 @@ body.animacoes-reduzidas *{animation-duration:0.01ms !important;transition-durat
   #voice-status{font-size:0.65rem !important;max-width:160px !important}
   .whatsapp-float{width:50px;height:50px;font-size:1.8rem;bottom:100px;right:15px}
 }
+  /* ===== PAPAI NOEL DE TRENÓ (Boas Festas) ===== */
+.santa-sleigh {
+  position: fixed;
+  top: 92px;
+  left: 0;
+  z-index: 9990;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  pointer-events: none;
+  user-select: none;
+  will-change: transform;
+  animation: santa-cross 20s linear infinite;
+}
+.santa-msg {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(.7rem, 1.6vw, .95rem);
+  letter-spacing: .12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  background: rgba(69, 10, 18, .88);
+  border: 1px solid rgba(201, 168, 76, .5);
+  padding: 4px 12px;
+  border-radius: 100px;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(0,0,0,.5);
+  backdrop-filter: blur(6px);
+}
+.santa-icons {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+  line-height: 1;
+  filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .55));
+  animation: santa-bob 2.4s ease-in-out infinite;
+}
+@keyframes santa-cross {
+  0%   { transform: translateX(-240px) translateY(0); }
+  50%  { transform: translateX(calc(100vw + 240px)) translateY(-26px); }
+  100% { transform: translateX(-240px) translateY(0); }
+}
+@keyframes santa-bob {
+  0%, 100% { transform: translateY(0)    rotate(-2deg); }
+  50%      { transform: translateY(-8px) rotate(2deg);  }
+}
+body.animacoes-reduzidas .santa-sleigh { display: none !important; }
+@media (max-width: 600px) {
+  .santa-sleigh { top: 78px; }
+  .santa-msg     { font-size: .62rem; padding: 3px 9px; }
+}
 </style>
 </head>
 <body>
@@ -917,7 +967,11 @@ body.animacoes-reduzidas *{animation-duration:0.01ms !important;transition-durat
 <div vw class="enabled"><div vw-access-button class="active"></div><div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div></div>
 <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
 <script>new window.VLibras.Widget('https://vlibras.gov.br/app');</script>
-
+<!-- 🎅 Papai Noel de Trenó – Boas Festas -->
+<div class="santa-sleigh" aria-hidden="true" title="Boas Festas do CAED!">
+  <span class="santa-msg">🎄 Boas Festas! 🎄</span>
+  <span class="santa-icons">🦌🛷🎅</span>
+</div>
 <div id="cookie-consent-banner" style="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);width:90%;max-width:900px;background:rgba(11,37,30,0.95);backdrop-filter:blur(10px);padding:18px 25px;border-radius:12px;box-shadow:0 8px 40px rgba(0,0,0,0.6);border:1px solid #c5a880;z-index:9999;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:15px;font-family:'Inter',sans-serif;">
   <div style="flex:1 1 100%;text-align:center;color:#e2e8f0;font-size:0.9rem;line-height:1.5;">
     <i class="fas fa-shield-alt" style="color:#c5a880;margin-right:8px;"></i>
@@ -1057,6 +1111,16 @@ document.addEventListener('DOMContentLoaded', function() {
         || form.submit();
     }
   }
+})();
+</script>
+  <script>
+(function () {
+  const hoje = new Date();
+  const mes  = hoje.getMonth();
+  const dia  = hoje.getDate();
+  const natal = (mes === 11 && dia >= 1) || (mes === 0 && dia <= 6);
+  const el = document.querySelector('.santa-sleigh');
+  if (el && !natal) el.remove();
 })();
 </script>
 </body>
