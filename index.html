@@ -1115,12 +1115,18 @@ document.addEventListener('DOMContentLoaded', function() {
 </script>
   <script>
 (function () {
-  const hoje = new Date();
-  const mes  = hoje.getMonth();
-  const dia  = hoje.getDate();
-  const natal = (mes === 11 && dia >= 1) || (mes === 0 && dia <= 6);
-  const el = document.querySelector('.santa-sleigh');
-  if (el && !natal) el.remove();
+  var agora = new Date();
+  var brasilia = new Date(agora.toLocaleString('en-US', { timeZone: 'America/Sao_Paulo' }));
+  var mes = brasilia.getMonth();
+  var dia = brasilia.getDate();
+  var emEpoca = (mes === 11 && dia >= 1) || (mes === 0 && dia <= 6);
+
+  if (!emEpoca) {
+    var btn = document.getElementById('santaMusicBtn');
+    if (btn && btn.classList.contains('playing')) btn.click();
+    document.querySelectorAll('.santa-sleigh, .snow-container, .santa-music-btn')
+      .forEach(function (el) { el.remove(); });
+  }
 })();
 </script>
 </body>
